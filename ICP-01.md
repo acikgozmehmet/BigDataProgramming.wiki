@@ -1,6 +1,6 @@
 # Installation of Cloudera and visualize data with Hue
 ## Objectives
-* Use the given dataset
+*       Use the given dataset
 *       VirtualBox and Cloudera Installation 
 *       Use the given dataset
 * 	Load it in hadoop hdfs
@@ -12,6 +12,7 @@
 
 ### VirtualBox and Cloudera Installation
 Use the following link to download oracle virtual box
+
  [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
 
 
