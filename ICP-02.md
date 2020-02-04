@@ -1,1 +1,1 @@
-# ICP-02
+# Hadoop MapReduce and Hadoop Distributed File System (HDFS)
