@@ -6,7 +6,7 @@
 
 ### 1.	Counting the frequency of words in the given input with MapReduce algorithm
 
-
+[https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-02/SourceCode/WordCount.zip](WordCount)
 
 `hadoop fs -mkdir /user/cloudera/icp2`
 
