@@ -1,4 +1,4 @@
-# Installation of Cloudera and visualize data with Hue
+# ICP-01: Installation of Cloudera and visualize data with Hue
 ## Objectives
 
 * VirtualBox and Cloudera Installation
