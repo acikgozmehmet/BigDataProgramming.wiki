@@ -1,4 +1,4 @@
-# Hadoop MapReduce and Hadoop Distributed File System (HDFS)
+# ICP-02 : Hadoop MapReduce and Hadoop Distributed File System (HDFS)
 ## Objectives 
 1. Counting the frequency of words in the given input with MapReduce algorithm
 2. Counting the frequency of  words in given text file that starts with letter ‘a’
