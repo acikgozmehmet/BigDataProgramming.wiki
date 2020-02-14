@@ -4,7 +4,7 @@
 
 ## 1.	Matrix Multiplication in Map Reduce
 Suppose we have a i x j matrix M, whose element in row i and column j will be denoted mij and a j x k matrix N whose element in row j and column k is donated by njk then the product P = MN will be i x k matrix P whose element in row i and column k will be donated by pik , where  p(i,k) = mij * njk
-![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-03/Documentation/Slide1.JPG](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-03/Documentation/Slide1.JPG)
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-03/Documentation/Slide0.JPG](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-03/Documentation/Slide0.JPG)
 
 ### Map Function
 Map function will create (key, value) pairs from the input data as it is described in the following algorithm.
@@ -25,9 +25,16 @@ Reduce function will use the output of the Map function and perform the calculat
 
 **Algorithm 2: The Reduce Function**
 1. For each key (i,k); 
+
            it will sort values begin with M by j in the list List-M
+
            it will sort values begin with N by j in the list List-N
+
            it will multiply mij abd njk for the jth value of each list.
+
            it will sum up mij*njk
+
 2. It will return the result.
+
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-03/Documentation/Slide1.JPG](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-03/Documentation/Slide1.JPG)
 
