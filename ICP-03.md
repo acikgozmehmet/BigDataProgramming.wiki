@@ -19,3 +19,15 @@ Map function will create (key, value) pairs from the input data as it is describ
 3. We will have a set of (key, value) pairs that each key (i,k) has a list with values (M,j, mij) and (N,j,njk)) for all possible values of j.
 
 ![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-03/Documentation/Slide3.JPG](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-03/Documentation/Slide3.JPG)
+
+### Reduce Function
+Reduce function will use the output of the Map function and perform the calculations and produces key,value pairs as described in the following algorithm. Please note that all outputs are written to HDFS.
+
+**Algorithm 2: The Reduce Function**
+1. For each key (i,k); 
+           it will sort values begin with M by j in the list List-M
+           it will sort values begin with N by j in the list List-N
+           it will multiply mij abd njk for the jth value of each list.
+           it will sum up mij*njk
+2. It will return the result.
+
