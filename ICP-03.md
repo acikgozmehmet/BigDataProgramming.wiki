@@ -65,3 +65,6 @@ To run the program:
 
 
 ![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-03/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_13_02_2020_19_37_20.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-03/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_13_02_2020_19_37_20.png)
+
+**References :** 
+* https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/
