@@ -48,3 +48,9 @@ Hive is a data warehousing system to store structured data on Hadoop file system
     `select distributer_id,vol_OUT from petrol order by vol_OUT  limit 10;`
 
 ![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_42_29_P3.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_42_29_P3.png)
+
+**4. List all distributors who have this difference, along with the year and the difference which they have in that year.**
+
+     `select distributer_name, year from petrol where (vol_IN-vol_OUT) > 500;`
+
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_47_38_P4.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_47_38_P4.png)
