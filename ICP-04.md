@@ -55,7 +55,7 @@ Hive is a data warehousing system to store structured data on Hadoop file system
 
 ![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_47_38_P4.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_47_38_P4.png)
 
-###2. Create Hive Tables and Perform Queries for Use Case based on Olympics Data.
+### 2. Create Hive Tables and Perform Queries for Use Case based on Olympics Data.
 
 * Create table 
 
@@ -66,4 +66,29 @@ Hive is a data warehousing system to store structured data on Hadoop file system
    `load data local inpath '/home/cloudera/ICP-4/olympic_data.csv' into table olympic;`
 
 *  Executing queries:
+**1. Using the dataset list the total number of medals won by each country in swimming.**
+
+`select country, SUM(total) from olympic where sport = "Swimming" group by country;`
+
+
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_58_44_O1.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_58_44_O1.png)
+
+**2. Display real life number of medals India won year wise.**
+
+    `select year, SUM(total) from olympic where country = "India" group by year;`
+
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_02_03_O2.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_02_03_O2.png)
+
+
+
+
+#3
+select country, SUM(total) from olympic group by country;
+#4
+select country, SUM(gold) from olympic group by country;
+
+#5
+select distinct(country), year from olympic where sport="Shooting" order by year, country;
+
+
 
