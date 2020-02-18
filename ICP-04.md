@@ -13,6 +13,9 @@ Hive is a data warehousing system to store structured data on Hadoop file system
 
    **Dataset:** [https://umkc.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x](https://umkc.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x)
 
+4. **Bonus:** List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 - 4.9 and only the male users rate the movie.
+
+
 ### 1. Create Hive Tables and Perform Queries for Use Case based on Petrol Data.
 * Start hive from command shell
 
@@ -140,3 +143,15 @@ Perform following tasks:
 
 ![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_20_07_03_M4.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_20_07_03_M4.png)
 
+
+### 4. **Bonus:** List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 - 4.9 and only the male users rate the movie.
+
+`select title, rating, gender, genres from movies JOIN ratings ON movies.movieId = ratings.movieId JOIN users ON ratings.userId = users.userId WHERE (array_contains(genres,'Action') OR array_contains(genres, 'Drama')) AND rating >=4.4 AND rating <= 4.9 AND gender ='M';`
+
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_20_18_19_Bonus.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_20_18_19_Bonus.png)
+
+**References**
+
+1. Hadoop 2009: http://www.slideshare.net/cloudera/hw09-hadoop-development-at-facebook-hive-and-hdfs
+
+2. Hive Examples: https://umkc.box.com/s/1dcugk08caqzitgqvrthiqe5n6sgznd5
