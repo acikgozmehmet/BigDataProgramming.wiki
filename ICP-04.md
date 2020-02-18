@@ -54,3 +54,16 @@ Hive is a data warehousing system to store structured data on Hadoop file system
      `select distributer_name, year from petrol where (vol_IN-vol_OUT) > 500;`
 
 ![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_47_38_P4.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_47_38_P4.png)
+
+###2. Create Hive Tables and Perform Queries for Use Case based on Olympics Data.
+
+* Create table 
+
+   `create table olympic (athlete STRING, age INT, country STRING, year STRING, closing STRING, sport STRING, gold INT, silver INT, bronze INT, total INT) row format delimited fields terminated by '\t' stored as textfile;`
+
+* Load petrol data into the created table 
+
+   `load data local inpath '/home/cloudera/ICP-4/olympic_data.csv' into table olympic;`
+
+*  Executing queries:
+
