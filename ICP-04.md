@@ -49,7 +49,7 @@ Hive is a data warehousing system to store structured data on Hadoop file system
 
 ![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_42_29_P3.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_42_29_P3.png)
 
-**4. List all distributors who have this difference, along with the year and the difference which they have in that year.**
+**4. The constraint to this query is the difference between vol_IN and vol_OUT is illegal in real life if greater than 500. As we see all distributors are receiving patrols on every next cycle.List all distributors who have this difference, along with the year and the difference which they have in that year.**
 
      `select distributer_name, year from petrol where (vol_IN-vol_OUT) > 500;`
 
