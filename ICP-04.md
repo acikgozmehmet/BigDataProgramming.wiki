@@ -35,3 +35,10 @@ Hive is a data warehousing system to store structured data on Hadoop file system
 **1. In real life what is the total amount of petrol in volume sold by every distributor?**
 
    `select distributer_name, SUM(vol_OUT) FROM petrol GROUP BY distributer_name;`
+
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_44_56_P1.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_44_56_P1.png)
+
+**2. Which are the top 10 distributors ID’s for selling petrol and also display the amount of petrol sold in volume by them individually?**
+
+    `select distributer_id,vol_OUT from petrol order by vol_OUT desc limit 10;`
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_44_01_P2.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_18_44_01_P2.png)
