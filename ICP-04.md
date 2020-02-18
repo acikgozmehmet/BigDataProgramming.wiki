@@ -12,3 +12,16 @@ Hive is a data warehousing system to store structured data on Hadoop file system
 3. Create Hive Tables and Perform Queries for Use Case based on Movielens dataset which has 3 datasets as movies, users and ratings.
 
    **Dataset:** [https://umkc.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x](https://umkc.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x)
+
+### 1. Create Hive Tables and Perform Queries for Use Case based on Petrol Data.
+* Start hive from command shell
+
+  hive
+
+* Create table 
+
+   `create table petrol (distributer_id STRING, distributer_name STRING, amt_IN STRING, amy_OUT STRING, vol_IN INT, vol_OUT INT, year INT) row format delimited fields terminated by ',' stored as textfile;`
+
+* Load petrol data into the created table 
+
+   `load data local inpath '/home/cloudera/petrol.txt' into table petrol;`
