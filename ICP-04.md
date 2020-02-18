@@ -79,16 +79,23 @@ Hive is a data warehousing system to store structured data on Hadoop file system
 
 ![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_02_03_O2.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_02_03_O2.png)
 
+**3. Find the total number of medals each country won display the name along with total medals.**
 
+    `select country, SUM(total) from olympic group by country;`
 
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_05_30_O3.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_05_30_O3.png)
 
-#3
-select country, SUM(total) from olympic group by country;
-#4
-select country, SUM(gold) from olympic group by country;
+**4. Find the real life number of gold medals each country won.**
 
-#5
-select distinct(country), year from olympic where sport="Shooting" order by year, country;
+    `select country, SUM(gold) from olympic group by country;`
+
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_08_59_04.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_08_59_04.png)
+
+**5. Which country got medals for Shooting, year wise classification?**
+
+    `select distinct(country), year from olympic where sport="Shooting" order by year, country;`
+
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_34_25_O5.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_34_25_O5.png)
 
 
 
