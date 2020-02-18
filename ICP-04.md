@@ -25,3 +25,9 @@ Hive is a data warehousing system to store structured data on Hadoop file system
 * Load petrol data into the created table 
 
    `load data local inpath '/home/cloudera/petrol.txt' into table petrol;`
+
+*  Executing queries:
+
+**1. In real life what is the total amount of petrol in volume sold by every distributor?**
+
+   `select distributer_name, SUM(vol_OUT) FROM petrol GROUP BY distributer_name;`
