@@ -97,5 +97,46 @@ Hive is a data warehousing system to store structured data on Hadoop file system
 
 ![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_34_25_O5.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_34_25_O5.png)
 
+### 3. Create Hive Tables and Perform Queries for Use Case based on Movielens dataset which has 3 datasets as movies, users and ratings.
 
+Perform following tasks:
+
+1. Create 3 tables called movies, ratings and users. Load the data into tables.
+
+`create table movies (movieId STRING, title STRING, genres ARRAY<STRING>) row format delimited fields terminated by ',' collection items terminated by '|' stored as textfile;`
+
+`load data local inpath '/home/cloudera/ICP-4/movies.csv' into table movies;`
+
+`alter table movies set tblproperties ("skip.header.line.count"="1");`
+
+` create table ratings (userId STRING, movieId INT, rating DECIMAL(2,1), timestamp STRING) row format delimited fields terminated by ',' stored as textfile;`
+
+`load data local inpath '/home/cloudera/ICP-4/ratings.csv' into table ratings;`
+
+`alter table ratings set tblproperties ("skip.header.line.count"="1");`
+
+`create table users (userId INT, gender STRING, occupation INT,zipcode INT) row format delimited fileds terminated by ',' stored as textfile;`
+
+`load data local inpath '/home/cloudera/ICP-4/users.txt' into table users;`
+
+`alter table users set tblproperties ("skip.header.line.count"="1");`
+
+2. For movies table:
+   List all movies with genre of movie is “Action” and “Drama”
+   `select title, genres from movies where array_contains(genres, 'Action') and array_contains(genres,'Drama');`
+
+    ![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_49_22_M2.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_49_22_M2.png)
+
+3. For Ratings table:
+   List movie ids of all movies with rating equal to 5.
+   
+    `select movieId, rating  from ratings where rating = 5;`
+
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_58_16_R3.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_19_58_16_R3.png)
+
+4. Find top 11 average rated "Action" movies with descending order of rating.
+
+    `select title, rating, genres from movies JOIN ratings ON movies.movieId = ratings.movieId where array_contains(genres, 'Action') order by rating desc limit 11;`
+
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_20_07_03_M4.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-04/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_02_2020_20_07_03_M4.png)
 
