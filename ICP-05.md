@@ -1,0 +1,1 @@
+# ICP 05: Sqoop is a transfer tool between Hadoop and SQL or Relational Databases
