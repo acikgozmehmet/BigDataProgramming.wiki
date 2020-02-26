@@ -105,19 +105,27 @@ Step 3: Verify whether table has been created:
 
 Step 4: Load data from hdfs to the created hive table:
 
-
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_31_34.png)
 
 Step 5: Verify whether the data has been imported:
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_32_18.png)
+
 Step 6: Verify the table inside hive warehouse:
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_35_02.png)
 
 Step 7: Create a table in MySQL:
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_36_47.png)
+
 Step 8: Export hive table into created MySQL table using sqoop:
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_45_37.png)
 
 Step 9: Verify the exported data from HDFS in MySQL:
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_46_04.png)
 
 ## 4. Perform three queries from databases
 
