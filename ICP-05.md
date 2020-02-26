@@ -128,5 +128,16 @@ Step 9: Verify the exported data from HDFS in MySQL:
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_46_04.png)
 
 ## 4. Perform three queries from databases
+Query-1: Statistics Queries:
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_59_02.png)
+
+Query-2: WordCount Queries:
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_20_02_48.png)
+
+Query-3: Identifying Pattern Queries:
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_20_17_54.png)
 
 ## References:
