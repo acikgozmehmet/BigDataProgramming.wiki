@@ -41,10 +41,31 @@
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_18_30.png)
 
 ### Step 5: Insert some data into the student table:
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_23_10.png)
+
 ### Step 6: Print the table and make sure the values are inserted:
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_23_31.png)
+
 ### Step 7: We have our table in MySQL and now, we need to push it to the hdfs using sqoop :
+
+`sqoop import --connect jdbc:mysql://localhost/db1--username root --password cloudera --table student --m 1` 
+
+ > Please check out step 9 for output
+
 ### Step 8: Check in the pushed folder in hdfs:
+`hadoop fs -ls`
+`hadoop fs -ls student/`
+
+> Please check out step 9 for output
+
 ### Step 9: Print the content inside the pushed file:
+
+`hadoop fs -cat student/*`
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_34_54.png)
+
 ### Step 10: Create a new table called student_exported_from_hadoop:
 ### Step 11: Export data from HDFS into MySQL:
 ### Step 12: Verify whether the hdfs data is successfully exported to newly created table in MySQL:
