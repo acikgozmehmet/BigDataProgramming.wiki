@@ -16,7 +16,7 @@
 ## 2. Use Sqoop to import and export mySQL Tables to HDFS.
 
 ### Step 1: List databases already in MySQL:
-### Step 2: Create a new database named student:
+### Step 2: Create a new database named db1:
 ### Step 3: Set the created database as your current database:
 ### Step 4: Create a new table called student:
 ### Step 5: Insert some data into the student table:
