@@ -19,9 +19,27 @@
 ## 2. Use Sqoop to import and export mySQL Tables to HDFS.
 
 ### Step 1: List databases already in MySQL:
+`show databases;`
+
+![https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_14_20.png](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_14_20.png)
+
 ### Step 2: Create a new database named db1:
+
+`create database db1;`
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_14_58.png)
+
 ### Step 3: Set the created database as your current database:
+
+`use db1;`
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_15_24.png)
+
 ### Step 4: Create a new table called student:
+
+`create table student (id INT NOT NULL, name VARCHAR(20), major VARCHAR(20), gpa FLOAT, tutorId INT, PRIMARY KEY(id));`
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_18_30.png)
+
 ### Step 5: Insert some data into the student table:
 ### Step 6: Print the table and make sure the values are inserted:
 ### Step 7: We have our table in MySQL and now, we need to push it to the hdfs using sqoop :
