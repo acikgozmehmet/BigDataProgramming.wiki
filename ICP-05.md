@@ -89,54 +89,54 @@
 
 ## 3. Create Hive Tables, Use Sqoop to import and export tables to Relational Databases
 
-Step 1: hive:
+### Step 1: hive:
 
 `hive`
 
 > Please check out Step 4 for output
 
-Step 2: Create a new table called stocks:
+### Step 2: Create a new table called stocks:
 
 > Please check out Step 4 for output
 
-Step 3: Verify whether table has been created:
+### Step 3: Verify whether table has been created:
 
 > Please check out Step 4 for output
 
-Step 4: Load data from hdfs to the created hive table:
+### Step 4: Load data from hdfs to the created hive table:
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_31_34.png)
 
-Step 5: Verify whether the data has been imported:
+### Step 5: Verify whether the data has been imported:
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_32_18.png)
 
-Step 6: Verify the table inside hive warehouse:
+### Step 6: Verify the table inside hive warehouse:
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_35_02.png)
 
-Step 7: Create a table in MySQL:
+### Step 7: Create a table in MySQL:
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_36_47.png)
 
-Step 8: Export hive table into created MySQL table using sqoop:
+### Step 8: Export hive table into created MySQL table using sqoop:
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_45_37.png)
 
-Step 9: Verify the exported data from HDFS in MySQL:
+### Step 9: Verify the exported data from HDFS in MySQL:
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_46_04.png)
 
 ## 4. Perform three queries from databases
-Query-1: Statistics Queries:
+### Query-1: Statistics Queries:
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_59_02.png)
 
-Query-2: WordCount Queries:
+### Query-2: WordCount Queries:
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_20_02_48.png)
 
-Query-3: Identifying Pattern Queries:
+### Query-3: Identifying Pattern Queries:
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_20_17_54.png)
 
