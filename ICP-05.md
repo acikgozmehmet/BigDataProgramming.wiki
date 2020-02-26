@@ -87,8 +87,36 @@
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_44_32.png)
 
-## 3. Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases
+## 3. Create Hive Tables, Use Sqoop to import and export tables to Relational Databases
 
+Step 1: hive:
+
+`hive`
+
+> Please check out Step 4 for output
+
+Step 2: Create a new table called stocks:
+
+> Please check out Step 4 for output
+
+Step 3: Verify whether table has been created:
+
+> Please check out Step 4 for output
+
+Step 4: Load data from hdfs to the created hive table:
+
+
+
+Step 5: Verify whether the data has been imported:
+
+Step 6: Verify the table inside hive warehouse:
+
+
+Step 7: Create a table in MySQL:
+
+Step 8: Export hive table into created MySQL table using sqoop:
+
+Step 9: Verify the exported data from HDFS in MySQL:
 
 
 ## 4. Perform three queries from databases
