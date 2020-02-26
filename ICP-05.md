@@ -67,8 +67,25 @@
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_34_54.png)
 
 ### Step 10: Create a new table called student_exported_from_hadoop:
+
+`mysql> use db1;`
+`mysql > create table student_exported_from_hadoop (id INT NOT NULL, name VARCHAR(20),  major VARCHAR(20), gpa FLOAT, tutorId INT, PRIMARY KEY(id));`
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_39_27.png)
+
 ### Step 11: Export data from HDFS into MySQL:
+
+`sqoop export --connect jdbc:mysql://localhost/db1--username root --password cloudera --table student_exported_from_hadoop --export-dir student/part-m-00000`
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_43_25.png)
+
 ### Step 12: Verify whether the hdfs data is successfully exported to newly created table in MySQL:
+
+`use db1;`
+`show tables;`
+`select * from student_exported_from_hadoop;`
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_44_32.png)
 
 ## 3. Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases
 
