@@ -151,11 +151,16 @@
 ## 4. Perform three queries from databases
 ### Query-1: Statistics Queries:
 
+
+> **Definition**: Statistics is the discipline that concerns the collection, organization, analysis, interpretation and presentation of data.In applying statistics to a scientific, industrial, or social problem, it is conventional to begin with a statistical population or a statistical model to be studied.
+
 `hive > analyze table ogrenci compute statistics;`
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_19_59_02.png)
 
 ### Query-2: WordCount Queries:
+> To count the names in the table
+
 
 `hive> select word,count(1) as count from(select explode(split(name,'//s')) as word from ogrenci) temptable group by word;`
 
@@ -163,8 +168,15 @@
 
 ### Query-3: Identifying Pattern Queries:
 
+> **Definition:** SQL pattern matching allows you to search for patterns in data if you don't know the exact word or phrase you are seeking. This kind of SQL query uses wildcard characters to match a pattern, rather than specifying it exactly. For example, you can use the wildcard "C%" to match any string beginning with a capital C.
+
+
 `hive > select * from ogrenci where tutorId = 1000 OR major LIKE 'C%';`
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_20_17_54.png)
 
 ## References:
+http://sqoop.apache.org/
+https://www.tutorialspoint.com/sqoop/index.htm
+https://en.wikipedia.org/wiki/Statistics
+https://www.lifewire.com/pattern-matching-in-sql-server-queries-1019799
