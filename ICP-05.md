@@ -82,8 +82,11 @@
 ### Step 12: Verify whether the hdfs data is successfully exported to newly created table in MySQL:
 
 `use db1;`
+
 `show tables;`
+
 `select * from student_exported_from_hadoop;`
+
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-05/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_02_2020_18_44_32.png)
 
