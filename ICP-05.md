@@ -177,6 +177,9 @@
 
 ## References:
 http://sqoop.apache.org/
+
 https://www.tutorialspoint.com/sqoop/index.htm
+
 https://en.wikipedia.org/wiki/Statistics
+
 https://www.lifewire.com/pattern-matching-in-sql-server-queries-1019799
