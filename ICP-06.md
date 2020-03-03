@@ -6,14 +6,16 @@ Solr is highly reliable, scalable and fault tolerant, providing distributed inde
 
 
 1.   Film Dataset
+
      Dataset: https://github.com/apache/lucene-solr/blob/master/solr/example/films/films.csv
 
-         ICP question: Execute any 5 queries on the given dataset 
+     ICP question: Execute any 5 queries on the given dataset 
 
 2.   Books Dataset
+
      Dataset: https://github.com/apache/lucene-solr/blob/master/solr/example/exampledocs/books.csv
 
-         ICP question: Execute any 5 queries on the given dataset 
+     ICP question: Execute any 5 queries on the given dataset 
 
 
 ***
