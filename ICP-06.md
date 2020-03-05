@@ -61,7 +61,7 @@ Solr is highly reliable, scalable and fault tolerant, providing distributed inde
 
 **Query 2:**
 
-Range queries
+**Range queries**
 
 To print the movie name, director, genre and release date which got released before 2010-01-01.
 
@@ -69,7 +69,7 @@ To print the movie name, director, genre and release date which got released bef
 
 **Query 3:**
 
-To do fuzzy search on the word "roam".
+**To do fuzzy search on the word "roam".**
 
 To print the same details for the movies whose name contains 75 % of the letters coincident with "roam"
 
@@ -77,7 +77,7 @@ To print the same details for the movies whose name contains 75 % of the letters
 
 **Query 4:**
 
-Using OR operator with boosting
+**Using OR operator with boosting**
 
 To print the movie name, director, genre and release date of the movies whose category is "comedy" or got released date 2005
 
@@ -86,7 +86,7 @@ To print the movie name, director, genre and release date of the movies whose ca
 
 **Query 5:**
 
-Proximity search
+**Proximity search**
 
 To print the movie name, director, genre and release date of the movies whose name has "Heaven" and "Trip" words in the neighborhood of 3.
  
@@ -118,7 +118,7 @@ To print the movie name, director, genre and release date of the movies whose na
 
 **Query 1:**
 
-  Range query with AND operator
+  **Range query with AND operator**
 
   To print id, author, and price of the books whose genre is "fantasy" AND price range is between 5 and 7 in ascending order
 
@@ -126,14 +126,15 @@ To print the movie name, director, genre and release date of the movies whose na
 
 **Query 2:**
 
-   Query with AND operator
+   **Query with AND operator**
 
   To print id, author, and price of the books whose price is higher than 6 AND not available in stocks in ascending order
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_02_03_2020_20_24_12.png)
 
 **Query 3:**
-  Query with boosting and OR operator
+
+  **Query with boosting and OR operator**
 
   To print id, author, and price of the books whose author name is "George" OR title contains the word "company" in ascending order
 
@@ -141,7 +142,7 @@ To print the movie name, director, genre and release date of the movies whose na
 
 **Query 4:**
  
-  Proximity Query:
+  **Proximity Query:**
 
   To print id, author, and price of the books whose series have the words of "Song" and "Fire" in the proximity of 10 in ascending order
 
@@ -149,11 +150,11 @@ To print the movie name, director, genre and release date of the movies whose na
 
 **Query 5:**
 
-   Fuzzy Query
+   **Fuzzy Query:**
 
+    To print name, price and author of the books whose name contains at least 80 % of the letters of the word 'Georeg'
 
-
-
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_04_03_2020_20_42_02.png)
 
 
 ## References:
