@@ -112,6 +112,8 @@ To print the movie name, director, genre and release date of the movies whose na
 
    Please check out the previous section on Films Dataset.
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_02_03_2020_20_16_12.png)
+
 ## Queries on Books Dataset
 
 **Query 1:**
@@ -120,7 +122,7 @@ To print the movie name, director, genre and release date of the movies whose na
 
   To print id, author, and price of the books whose genre is "fantasy" AND price range is between 5 and 7 in ascending order
 
-
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_02_03_2020_20_20_06.png)
 
 **Query 2:**
 
@@ -128,12 +130,14 @@ To print the movie name, director, genre and release date of the movies whose na
 
   To print id, author, and price of the books whose price is higher than 6 AND not available in stocks in ascending order
 
-
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_02_03_2020_20_24_12.png)
 
 **Query 3:**
+  Query with boosting and OR operator
 
   To print id, author, and price of the books whose author name is "George" OR title contains the word "company" in ascending order
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_02_03_2020_20_26_52.png)
 
 **Query 4:**
  
@@ -141,6 +145,7 @@ To print the movie name, director, genre and release date of the movies whose na
 
   To print id, author, and price of the books whose series have the words of "Song" and "Fire" in the proximity of 10 in ascending order
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_02_03_2020_20_31_15.png)
 
 **Query 5:**
 
