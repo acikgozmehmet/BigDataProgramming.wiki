@@ -55,13 +55,37 @@ Solr is highly reliable, scalable and fault tolerant, providing distributed inde
 ## Queries on Films Dataset
 **Query 1:**
 
+  To print movie name, director and release date where genre is Bollywood from top 200 records and print in ascending order of movie name.
+
+
+
 **Query 2:**
+
+Range queries
+
+To print the movie name, director, genre and release date which got released before 2010-01-01.
+
 
 **Query 3:**
 
+To do fuzzy search on the word "roam".
+
+To print the same details for the movies whose name contains 75 % of the letters coincident with "roam"
+
 **Query 4:**
 
+Using OR operator with boosting
+
+To print the movie name, director, genre and release date of the movies whose category is "comedy" or got released date 2005
+
+
 **Query 5:**
+
+Proximity search
+
+To print the movie name, director, genre and release date of the movies whose name has "Heaven" and "Trip" words in the neighborhood of 3.
+ 
+
 
 ## 2.   Books Dataset
 
