@@ -111,13 +111,38 @@ To print the movie name, director, genre and release date of the movies whose na
 
 **Query 1:**
 
+  Range query with AND operator
+
+  To print id, author, and price of the books whose genre is "fantasy" AND price range is between 5 and 7 in ascending order
+
+
+
 **Query 2:**
+
+   Query with AND operator
+
+  To print id, author, and price of the books whose price is higher than 6 AND not available in stocks in ascending order
+
+
 
 **Query 3:**
 
+  To print id, author, and price of the books whose author name is "George" OR title contains the word "company" in ascending order
+
+
 **Query 4:**
+ 
+  Proximity Query:
+
+  To print id, author, and price of the books whose series have the words of "Song" and "Fire" in the proximity of 10 in ascending order
+
 
 **Query 5:**
+
+   Fuzzy Query
+
+
+
 
 
 
