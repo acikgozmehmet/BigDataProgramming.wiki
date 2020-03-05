@@ -57,7 +57,7 @@ Solr is highly reliable, scalable and fault tolerant, providing distributed inde
 
   To print movie name, director and release date where genre is Bollywood from top 200 records and print in ascending order of movie name.
 
-
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_02_03_2020_19_36_30.png)
 
 **Query 2:**
 
@@ -65,6 +65,7 @@ Range queries
 
 To print the movie name, director, genre and release date which got released before 2010-01-01.
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_02_03_2020_19_41_21.png)
 
 **Query 3:**
 
@@ -72,11 +73,15 @@ To do fuzzy search on the word "roam".
 
 To print the same details for the movies whose name contains 75 % of the letters coincident with "roam"
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_02_03_2020_19_49_18.png)
+
 **Query 4:**
 
 Using OR operator with boosting
 
 To print the movie name, director, genre and release date of the movies whose category is "comedy" or got released date 2005
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_02_03_2020_19_55_26.png)
 
 
 **Query 5:**
@@ -85,7 +90,7 @@ Proximity search
 
 To print the movie name, director, genre and release date of the movies whose name has "Heaven" and "Trip" words in the neighborhood of 3.
  
-
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_02_03_2020_20_01_21.png)
 
 ## 2.   Books Dataset
 
