@@ -152,7 +152,7 @@ To print the movie name, director, genre and release date of the movies whose na
 
    **Fuzzy Query:**
 
-    To print name, price and author of the books whose name contains at least 80 % of the letters of the word 'Georeg'
+To print name, price and author of the books whose name contains at least 80 % of the letters of the word 'Georeg'
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-06/Documentation/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_04_03_2020_20_42_02.png)
 
