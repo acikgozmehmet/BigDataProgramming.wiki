@@ -61,22 +61,33 @@ ICP-07: Cassandra
 
 **Select lastname and salary from employees table where jobtitle is "manager".**
 
-![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(19).png)
 
 **List the name,job,salary of every employee joined on ‘february 18,2000’,**
 
+`select lastname, jobtitle, salary from emp where hiredate='2000-02-18' allow filtering;`
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(19).png)
 
 
 **List name and annual salary of all the employees.**
 
+`select lastname, salary from emp;`
+
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(20).png)
 
 **Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.**
+
+`select lastname, salary, managerid from emp where salary=45000 allow filtering;`
+
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(21).png)
 
 
 ## **Bonus**
 **Write a query that displays last names with first letter capitalized and all other letters in lowercase and length of lastnames whose lastnames start with J, G or S.**
+
+`CREATE CUSTOM INDEX  fn_prefix ON emp (lastname) USING 'org.apache.cassandra.index.sasi.SASIIndex';`
+
+`SELECT * FROM emp WHERE lastname LIKE 'G%';`
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(22).png)
 
