@@ -88,7 +88,7 @@ ICP-07: Cassandra
 
 
 ## **Bonus**
-**Write a query that displays last names with first letter capitalized and all other letters in lowercase and length of lastnames whose lastnames start with J, G or S.**
+**Write a query that displays last names with first letter capitalized and all other letters in lowercase start with G.**
 
 `CREATE CUSTOM INDEX  fn_prefix ON emp (lastname) USING 'org.apache.cassandra.index.sasi.SASIIndex';`
 
