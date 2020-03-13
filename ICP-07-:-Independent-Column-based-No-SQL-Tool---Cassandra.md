@@ -92,3 +92,8 @@ Then open another cmd with admin priviligies again and type the following comman
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(22).png)
 
+
+### References:
+
+1. http://cassandra.apache.org/
+2. UMKC Course Notes - CSEE5590-0001/490-0003: Big Data Programming
