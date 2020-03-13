@@ -1,4 +1,4 @@
-ICP-07: Cassandra
+# ICP-07: Independent Column based No SQL Tool - Cassandra
 
 ## Installation:
 1. Download Python 2.7.X (https://www.python.org/downloads/release/python-2717/)
@@ -13,7 +13,14 @@ ICP-07: Cassandra
 
 **How to run Cassandra:**
 
- c:\python27\python cqlsh.py (If you have several Python versions installed on your system)
+After installation, open the cmd with admin privileges and execute the following command to initiliaze the cassandra
+
+`C:\Program Files\apache-cassandra-3.11.6\bin>> cassandra.bat` 
+
+Then open another cmd with admin priviligies again and type the following command to get the shell
+
+`C:\Program Files\apache-cassandra-3.11.6\bin >> c:\python27\python cqlsh.py` 
+(If you have several Python versions installed on your system)
 
 ***
 
@@ -42,45 +49,34 @@ ICP-07: Cassandra
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(16).png)
 
 
-1.	
-2.	
-3.	
-4.	
-5.	
-
-
-
 ## Exercises
 
-**List the empID,ename,jobtitle,and hiredate of employee from the employee table.**
+**1. List the empID,ename,jobtitle,and hiredate of employee from the employee table.**
 
 `select employee_id, lastname, jobtitle, hiredate from emp;`
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(17).png)
 
-**List the name,salary of the employees who are clerks.**
+**2. List the name,salary of the employees who are clerks.**
 
 `select lastname, salary from emp where jobtitle ='clerks' allow filtering;`
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(18).png)
 
-**Select lastname and salary from employees table where jobtitle is "manager".**
-
-
-**List the name,job,salary of every employee joined on ‘february 18,2000’,**
+**3. List the name,job,salary of every employee joined on ‘february 18,2000’,**
 
 `select lastname, jobtitle, salary from emp where hiredate='2000-02-18' allow filtering;`
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(19).png)
 
 
-**List name and annual salary of all the employees.**
+**4. List name and annual salary of all the employees.**
 
 `select lastname, salary from emp;`
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(20).png)
 
-**Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.**
+**5. Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.**
 
 `select lastname, salary, managerid from emp where salary=45000 allow filtering;`
 
