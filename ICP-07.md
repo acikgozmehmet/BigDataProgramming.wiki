@@ -54,9 +54,14 @@ ICP-07: Cassandra
 
 **List the empID,ename,jobtitle,and hiredate of employee from the employee table.**
 
+`select employee_id, lastname, jobtitle, hiredate from emp;`
+
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(17).png)
 
 **List the name,salary of the employees who are clerks.**
+
+`select lastname, salary from emp where jobtitle ='clerks' allow filtering;`
+
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(18).png)
 
 **Select lastname and salary from employees table where jobtitle is "manager".**
