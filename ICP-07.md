@@ -41,16 +41,42 @@ ICP-07: Cassandra
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(16).png)
 
-**To select id, lastname, jobtitle, hire date from the employees table.**
+
+1.	
+2.	
+3.	
+4.	
+5.	
+
+
+
+## Exercises
+
+**List the empID,ename,jobtitle,and hiredate of employee from the employee table.**
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(17).png)
 
-**To last name, salary from employees table where jobtitle is clerks.**
+**List the name,salary of the employees who are clerks.**
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(18).png)
 
 **Select lastname and salary from employees table where jobtitle is "manager".**
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(19).png)
 
+**List the name,job,salary of every employee joined on ‘february 18,2000’,**
 
+
+
+**List name and annual salary of all the employees.**
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(20).png)
+
+**Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.**
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(21).png)
+
+
+## **Bonus**
+**Write a query that displays last names with first letter capitalized and all other letters in lowercase and length of lastnames whose lastnames start with J, G or S.**
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-07/Documentation/Screenshot%20(22).png)
 
