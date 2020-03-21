@@ -54,6 +54,7 @@ Th algorithm reads product_id and sales amount from each line by using map trans
  
 
 **References:**
+
 https://www.oreilly.com/library/view/data-algorithms/9781491906170/ch01.html
 
 https://stdatalabs.com/2017/02/mapreduce-vs-spark-secondary-sor/
