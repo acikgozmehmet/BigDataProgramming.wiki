@@ -40,6 +40,13 @@ Algorithm reads the key-value pair and then maps to the RDD using transformation
 
 ### 3. Retail Revenue
 
+The problem is to determine the revenues for each production the order list. 
+
+Algorithm:
+
+Th algorithm reads product_id and sales amount from each line by using map transformation and applies ReduceByKey and SortByKey transformations to determine the revenue for each product. Finally it saves the result into a file depicting product_id and revenue from that product.
+
+
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-08/Documentation/Screenshot-3.png)
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-08/Documentation/Screenshot-6.png)
@@ -47,5 +54,12 @@ Algorithm reads the key-value pair and then maps to the RDD using transformation
  
 
 **References:**
+https://www.oreilly.com/library/view/data-algorithms/9781491906170/ch01.html
+
+https://stdatalabs.com/2017/02/mapreduce-vs-spark-secondary-sor/
+
+https://www.quora.com/What-is-secondary-sort-in-Hadoop-and-how-does-it-work
 
 https://www.oreilly.com/library/view/data-algorithms/9781491906170/ch01.html
+
+https://www.ibm.com/support/knowledgecenter/en/SSZJPZ_11.7.0/com.ibm.swg.im.iis.ds.parjob.dev.doc/topics/rangepartitioner.html
