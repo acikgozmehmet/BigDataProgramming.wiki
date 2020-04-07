@@ -1,0 +1,48 @@
+# ICP 10 : DataFrames & SQL in Scala/Pyspark
+
+**Lesson Overview:**
+
+•	Data frames
+
+•	Construction of Data Frames
+
+•	SparkSQL
+
+•	Transformation
+
+•	Laziness
+
+•	Actions
+
+•	Basic Commands on Data frames
+
+•	Basic commands of SQL on Data frames
+
+
+***
+
+## Part – 1:
+### 1.	Import the dataset and create data frames directly on import. 
+### 2.	Save data to file.
+### 3.	Check for Duplicate records in the dataset.
+### 4.	Apply Union operation on the dataset and order the output by Country Name alphabetically. 
+### 5.	Use Groupby Query based on treatment.
+
+## Part – 2:
+### 1.	Apply the basic queries related to Joins and aggregate functions (at least 2)
+### 2.	Write a query to fetch 13th Row in the dataset. 
+
+## Part –3:(bonus)
+### 1.Write a parseLine method to split the comma-delimited row and create a Data frame.
+
+
+
+
+**References:**
+
+https://stackoverflow.com/questions/51689460/select-specific-columns-from-spark-dataframe
+
+https://jaceklaskowski.gitbooks.io/mastering-spark-sql/spark-sql-aggregate-functions.html
+
+https://stackoverflow.com/questions/29704333/spark-load-csv-file-as-dataframe
+
