@@ -24,6 +24,8 @@
 Spark SQL is a Spark module for structured data processing. Unlike the basic Spark RDD API, the interfaces provided by Spark SQL provide Spark with more information about the structure of both the data and the computation being performed. Internally, Spark SQL uses this extra information to perform extra optimizations. There are several ways to interact with Spark SQL including SQL and the Dataset API. When computing a result the same execution engine is used, independent of which API/language you are using to express the computation. This unification means that developers can easily switch back and forth between different APIs based on which provides the most natural way to express a given transformation.
 
 ## In Class Programming:
+
+[Please click on the link to reach the source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/SourceCode/SparkSQLProject/src/main/scala/icp/SparkSQLExercise.scala)
 ## Part – 1:
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/code1.png)
 
@@ -63,14 +65,16 @@ Spark SQL is a Spark module for structured data processing. Unlike the basic Spa
 
 There are 2 approaches implemented in here.
 
-###Approach-1:
+### Approach-1:
 
+[Please click on the link to reach the source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/SourceCode/SparkSQLProject/src/main/scala/bonus1/BonusQuestionFirstWay.scala)
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/bonus1/bonus1_code_screenshot.png)
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/bonus1/bonus1_ouput_screenshot.png)
 
 ### Approach-2
 
+[Please click on the link to reach the source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/SourceCode/SparkSQLProject/src/main/scala/bonus2/BonusQuestionSecondWay.scala)
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/bonus2/bonus2_code_screenshot.png)
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/bonus2/bonus2_output_screenshot.png)
