@@ -22,11 +22,23 @@
 ***
 
 ## Part – 1:
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/code1.png)
+
 ### 1.	Import the dataset and create data frames directly on import. 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/q1.png)
+
 ### 2.	Save data to file.
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/q2.png)
+
 ### 3.	Check for Duplicate records in the dataset.
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/q3.png)
+
 ### 4.	Apply Union operation on the dataset and order the output by Country Name alphabetically. 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/q4.png)
+
 ### 5.	Use Groupby Query based on treatment.
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/q5.png)
+
 
 ## Part – 2:
 ### 1.	Apply the basic queries related to Joins and aggregate functions (at least 2)
