@@ -81,6 +81,7 @@ There are 2 approaches implemented in here.
 
 
 **References:**
+
 https://spark.apache.org/docs/latest/sql-programming-guide.html
 
 https://stackoverflow.com/questions/51689460/select-specific-columns-from-spark-dataframe
