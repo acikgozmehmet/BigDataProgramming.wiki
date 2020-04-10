@@ -41,8 +41,19 @@
 
 
 ## Part – 2:
+
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/code2.png)
+
 ### 1.	Apply the basic queries related to Joins and aggregate functions (at least 2)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/p2-1.png)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/p2-1-2.png)
+
 ### 2.	Write a query to fetch 13th Row in the dataset. 
+
+https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/p2-2.png
 
 ## Part –3:(bonus)
 ### 1.Write a parseLine method to split the comma-delimited row and create a Data frame.
