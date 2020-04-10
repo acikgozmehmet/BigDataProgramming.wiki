@@ -20,7 +20,10 @@
 
 
 ***
+## Spark SQL, DataFrames and Datasets Guide
+Spark SQL is a Spark module for structured data processing. Unlike the basic Spark RDD API, the interfaces provided by Spark SQL provide Spark with more information about the structure of both the data and the computation being performed. Internally, Spark SQL uses this extra information to perform extra optimizations. There are several ways to interact with Spark SQL including SQL and the Dataset API. When computing a result the same execution engine is used, independent of which API/language you are using to express the computation. This unification means that developers can easily switch back and forth between different APIs based on which provides the most natural way to express a given transformation.
 
+## In Class Programming:
 ## Part – 1:
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/code1.png)
 
@@ -53,15 +56,28 @@
 
 ### 2.	Write a query to fetch 13th Row in the dataset. 
 
-https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/p2-2.png
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/icp/p2-2.png)
 
 ## Part –3:(bonus)
 ### 1.Write a parseLine method to split the comma-delimited row and create a Data frame.
 
+There are 2 approaches implemented in here.
 
+###Approach-1:
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/bonus1/bonus1_code_screenshot.png)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/bonus1/bonus1_ouput_screenshot.png)
+
+### Approach-2
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/bonus2/bonus2_code_screenshot.png)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/bonus2/bonus2_output_screenshot.png)
 
 
 **References:**
+https://spark.apache.org/docs/latest/sql-programming-guide.html
 
 https://stackoverflow.com/questions/51689460/select-specific-columns-from-spark-dataframe
 
