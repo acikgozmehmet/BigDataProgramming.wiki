@@ -1,6 +1,6 @@
 # Twitter Analysis on Trending Tweeters
 
-*  Dataset
+## Dataset
 
 Twitter makes public Tweets and replies available to developers, and allow developers to post Tweets via our API. Developers can access Tweets by searching for specific keywords, or requesting a sample of Tweets from specific accounts. These endpoints can easily be used by people to identify, understand and counter misinformation around public health initiatives.
 
@@ -8,9 +8,9 @@ We collected tweets on the topic “coronavirus” and saved them to files to pe
 
 The data we have collected is huge, so processing it in traditional manner is not possible. Hence we decided to use perform our analysis Hadoop Distributed File System to help us solve this problem.
 
-* Detail design of Features
+## Detail design of Features
 
-## MapReduce Framework:
+### MapReduce Framework:
 
 We employed a java-based Map Reduce framework to perform the analysis required for finding the trends in Tweeters. As we all know, a tweet object has the user object which contains information about the owner of the tweet. We decided to create a design which will help us find out the number of tweets by user within a time interval.
 
@@ -54,17 +54,13 @@ While mapping it will shuffle and sort on the basis of key.
 However, the sorting of the keys by default is in ascending order and we needed to use a Comparator in mapper  In order to get the desired list. In reducer we will swap back the desired result again, namely user.id and occurrences.
 
 
+## Preliminary Results and Test
+
+
+
 
 
 **Rerefences**
 https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/user-object
 
 https://github.com/stleary/JSON-java
-
-
-
-
-
-
-
-
