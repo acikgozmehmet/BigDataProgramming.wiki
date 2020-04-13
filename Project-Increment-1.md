@@ -8,7 +8,7 @@ We collected tweets on the topic “coronavirus” and saved them to files to pe
 
 The data we have collected is huge, so processing it in traditional manner is not possible. Hence we decided to use perform our analysis Hadoop Distributed File System to help us solve this problem.
 
-## Detail design of Features
+## Detail Design of Features
 
 ### MapReduce Framework:
 
@@ -78,3 +78,6 @@ However, the sorting of the keys by default is in ascending order and we needed 
 https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/user-object
 
 https://github.com/stleary/JSON-java
+
+https://stackoverflow.com/questions/26659753/processing-json-using-java-mapreduce
+
