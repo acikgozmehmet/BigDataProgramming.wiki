@@ -21,7 +21,12 @@ So, in order to find the top trends in tweeters in a given snapshot, we would ne
 2. Count all the 'user.id_str's.
 3. Find out top n 'user.id_str's by sorting them.
 
-* Implementation
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-1/Documentation/MapReduce/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_13_04_2020_16_09_53.png)
+
+[Please click on the link to reach to the source code.](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-1/SourceCode/MapReduce/TrendsTweeter.java)
+## Implementation
+
 In order to perform this analysis we created 2 MapReduce jobs; first one covers from step1 to step3, and the job covers step 4 and step 5
 
 **Step 1: Mapper**
@@ -56,8 +61,16 @@ However, the sorting of the keys by default is in ascending order and we needed 
 
 ## Preliminary Results and Test
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-1/Documentation/MapReduce/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_13_04_2020_16_20_26.png)
 
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-1/Documentation/MapReduce/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_13_04_2020_16_05_51.png)
+
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-1/Documentation/MapReduce/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_13_04_2020_16_13_17.png)
+
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-1/Documentation/MapReduce/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_13_04_2020_16_16_56.png)
 
 
 **Rerefences**
