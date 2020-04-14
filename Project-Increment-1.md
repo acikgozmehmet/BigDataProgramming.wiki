@@ -71,6 +71,8 @@ In order to check the result, we created another java application. We realized t
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-1/Documentation/MapReduce/TestTrendsTweeter.png)
 
+[Please click on the link to reach to the code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-1/SourceCode/MapReduce/TestTrendsTweeter.java)
+
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-1/Documentation/MapReduce/CrossValidation.png)
 
 **Rerefences**
