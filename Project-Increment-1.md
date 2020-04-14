@@ -65,10 +65,16 @@ Since the sorting of the keys by default is in ascending order, and we used a Co
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-1/Documentation/MapReduce/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_13_04_2020_16_16_56.png)
 
-**Test**
+###Test
+
 In order to check the result, we created another java application. We realized that our Map-reduce job gives the correct results. 
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-1/Documentation/MapReduce/TestTrendsTweeter.png)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-1/Documentation/MapReduce/CrossValidation.png)
+
 **Rerefences**
+
 https://help.twitter.com/en/rules-and-policies/twitter-api
 
 https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/user-object
