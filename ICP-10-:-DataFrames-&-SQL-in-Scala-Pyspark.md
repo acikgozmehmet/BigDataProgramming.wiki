@@ -74,14 +74,14 @@ Spark SQL is a Spark module for structured data processing. Unlike the basic Spa
 
 There are 2 approaches implemented in here.
 
-### Approach-1:
+### Approach-1 (Scala Case Class):
 
 [Please click on the link to reach the source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/SourceCode/SparkSQLProject/src/main/scala/bonus1/BonusQuestionFirstWay.scala)
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/bonus1/bonus1_code_screenshot.png)
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/bonus1/bonus1_ouput_screenshot.png)
 
-### Approach-2
+### Approach-2 (Schema with StructType):
 
 [Please click on the link to reach the source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/SourceCode/SparkSQLProject/src/main/scala/bonus2/BonusQuestionSecondWay.scala)
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-10/Documentation/bonus2/bonus2_code_screenshot.png)
