@@ -64,6 +64,14 @@ Finally, **Wordcount** algorithm is implemented on each line of every log file.
 
 ## 3.	Spark Streaming for Character Frequency using TCP Socket (Bonus)
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/bonus/1.png)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/bonus/input.png)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/bonus/2.png)
+
+
+
 
 
 References:
