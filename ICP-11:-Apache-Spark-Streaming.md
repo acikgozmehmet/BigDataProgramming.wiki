@@ -19,6 +19,11 @@ Its key abstraction is Apache Spark Discretized Stream or, in short, a Spark DSt
 ## In class exercise:
 
 ## 1.	Spark Streaming using Log File Generator
+We are using a log generator python script which reads some lines of a file (lorem.txt) and writes to a separate log file in  'log' folder. 
+
+Then each log file is streamed into Apache Spark code, streaming.py. Wordcount algorithm is implemented on each line of every log file. 
+
+
 
 ## 2.	Spark Streaming for TCP Socket
 
