@@ -40,6 +40,7 @@ Finally, **Wordcount** algorithm is implemented on each line of every log file.
 
 ## 2.	Spark Streaming for TCP Socket
 ## a.	Spark Streaming for TCP Socket Using NetCat 
+[Please click on the link to reach to the source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/SourceCode/spark-streaming/SparkSocket.py)
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/nc1.png)
 
@@ -54,6 +55,8 @@ Finally, **Wordcount** algorithm is implemented on each line of every log file.
 ## b.	Spark Streaming for TCP Socket Using File
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/spark-streaming%20%5BD__UMKC___Spring2020_CS5590BDP_Module-2_Lesson4_spark-streaming%5D%20-%20..._SparkSocket.py%20-%20PyCharm%204_16_2020%2012_52_16%20AM.png)
+
+[Please click on the link to reach to the source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/SourceCode/SparkStreamingScala/src/main/scala/NetworkWordCount.scala)
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/ss1.png)
 
