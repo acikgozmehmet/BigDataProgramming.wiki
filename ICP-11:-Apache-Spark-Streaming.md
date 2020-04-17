@@ -43,8 +43,6 @@ Finally, **Wordcount** algorithm is implemented on each line of every log file.
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/nc1.png)
 
-![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/nc2.png)
-
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/nc3.png)
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/nc4.png)
