@@ -21,7 +21,20 @@ Its key abstraction is Apache Spark Discretized Stream or, in short, a Spark DSt
 ## 1.	Spark Streaming using Log File Generator
 We are using a log generator python script which reads some lines of a file (lorem.txt) and writes to a separate log file in  'log' folder. 
 
-Then each log file is streamed into Apache Spark code, streaming.py. Wordcount algorithm is implemented on each line of every log file. 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question1/1.png)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question1/3.png)
+
+Then each log file is streamed into Apache Spark code with streaming.py.
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question1/2.png)
+
+Finally, **Wordcount** algorithm is implemented on each line of every log file. 
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question1/4.png)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question1/5.png)
+
 
 
 
