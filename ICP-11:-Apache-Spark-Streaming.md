@@ -90,4 +90,6 @@ https://spark.apache.org/docs/latest/streaming-programming-guide.html
 
 https://data-flair.training/blogs/apache-spark-streaming-tutorial/
 
+https://www.edureka.co/blog/spark-streaming/ 
+
 
