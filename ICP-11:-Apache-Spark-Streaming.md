@@ -39,7 +39,7 @@ Finally, **Wordcount** algorithm is implemented on each line of every log file.
 
 
 ## 2.	Spark Streaming for TCP Socket
-## a.	Using NetCat 
+## a.	Spark Streaming for TCP Socket Using NetCat 
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/nc1.png)
 
@@ -51,7 +51,15 @@ Finally, **Wordcount** algorithm is implemented on each line of every log file.
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/nc6.png)
 
-## b.	Using File
+## b.	Spark Streaming for TCP Socket Using File
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/ss1.png)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/ss2.png)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/ss3.png)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question2/spark-streaming%20%5BD__UMKC___Spring2020_CS5590BDP_Module-2_Lesson4_spark-streaming%5D%20-%20..._SparkSocket.py%20-%20PyCharm%204_16_2020%2012_52_16%20AM.png)
+
 ## 3.	Spark Streaming for Character Frequency using TCP Socket (Bonus)
 
 
