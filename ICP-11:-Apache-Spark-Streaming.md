@@ -20,15 +20,16 @@ Its key abstraction is Apache Spark Discretized Stream or, in short, a Spark DSt
 
 ## 1.	Spark Streaming using Log File Generator
 We are using a log generator python script which reads some lines of a file (lorem.txt) and writes to a separate log file in  'log' folder. 
+
 [Please click on the link to reach to the source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/SourceCode/spark-streaming/file.py)
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question1/1.png)
 
-[Please click on the link to reach to the source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/SourceCode/spark-streaming/streaming.py)
-
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question1/3.png)
 
-Then each log file is streamed into Apache Spark code with streaming.py.
+Then each log file is streamed into Apache Spark code with streaming.py. 
+
+[Please click on the link to reach to the source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/SourceCode/spark-streaming/streaming.py)
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-11/Documentation/question1/2.png)
 
