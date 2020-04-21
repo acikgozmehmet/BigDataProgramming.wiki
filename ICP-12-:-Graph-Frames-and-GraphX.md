@@ -1,3 +1,15 @@
+# ICP 12: Graph Frames and GraphX
+## Objectives
+*  Graph frames
+* GraphX vs Graph frames
+* Pyspark and Scala environment setup
+* Basic Commands on for creation of data frames
+* Basic commands of graph frame algorithms
+* Loading and saving data to file
+
+## Overview
+GraphX is a new component in Spark for graphs and graph-parallel computation. At a high level, GraphX extends the Spark RDD by introducing a new Graph abstraction: a directed multigraph with properties attached to each vertex and edge. To support graph computation, GraphX exposes a set of fundamental operators (e.g., subgraph, joinVertices, and aggregateMessages) as well as an optimized variant of the Pregel API. In addition, GraphX includes a growing collection of graph algorithms and builders to simplify graph analytics tasks.
+
 
     Logger.getLogger("org").setLevel(Level.ERROR)
     val spark = SparkSession.builder().appName("GraphFrameApplication").master("local[*]").getOrCreate()
@@ -90,3 +102,9 @@
 
 
     spark.stop()
+
+
+
+References:
+
+https://spark.apache.org/docs/latest/graphx-programming-guide.html
