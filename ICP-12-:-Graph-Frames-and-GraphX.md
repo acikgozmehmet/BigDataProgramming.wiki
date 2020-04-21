@@ -115,3 +115,5 @@ A **regular graph** is a graph where each vertex has the same number of edges. A
 References:
 
 https://spark.apache.org/docs/latest/graphx-programming-guide.html
+https://www.edureka.co/blog/spark-graphx/
+https://mapr.com/blog/how-get-started-using-apache-spark-graphx-scala/
