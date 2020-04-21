@@ -14,7 +14,8 @@ A **directed graph** is a graph where the edges have a direction associated with
 
 A **regular graph** is a graph where each vertex has the same number of edges. An example of a regular graph is Facebook friends. If Bob is a friend of Carol, then Carol is also a friend of Bob.
 
-## In Class Programming (Part – 1):
+## In Class Programming :
+## Part – 1
 
 
     Logger.getLogger("org").setLevel(Level.ERROR)
