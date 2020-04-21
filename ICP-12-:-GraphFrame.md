@@ -68,3 +68,25 @@
 ### 11.	Apply the motif findings.
     val motifs = g.find("(a)-[ab]->(b); (b)-[bc]->(c); (c)-[ca]->(a)").show(20, false)
 
+##     Bonus
+###    1.Vertex degree
+          g.degrees.show(10)
+
+###    2. what are the most common destinations in the dataset from location to location.
+          g.edges.groupBy("src", "dst").count().orderBy(desc("count")).show(10)
+
+###    3. what is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
+          val df1 = in_Degree.orderBy(desc("inDegree"))
+          val df2 = out_Degree.orderBy("outDegree")
+          val df = df1.join(df2, Seq("id"))
+                           .selectExpr("id", "double(inDegree)/double(outDegree) as degreeRatio")
+          df.orderBy(desc("degreeRatio")).limit(10).show(5, false)
+
+
+
+###    4.Save graphs generated to a file.
+          g.vertices.write.parquet("output_vertices")
+          g.edges.write.parquet("output_edges")
+
+
+    spark.stop()
