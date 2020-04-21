@@ -10,6 +10,12 @@
 ## Overview
 GraphX is a new component in Spark for graphs and graph-parallel computation. At a high level, GraphX extends the Spark RDD by introducing a new Graph abstraction: a directed multigraph with properties attached to each vertex and edge. To support graph computation, GraphX exposes a set of fundamental operators (e.g., subgraph, joinVertices, and aggregateMessages) as well as an optimized variant of the Pregel API. In addition, GraphX includes a growing collection of graph algorithms and builders to simplify graph analytics tasks.
 
+A **directed graph** is a graph where the edges have a direction associated with them. An example of a directed graph is a Twitter follower. The vertices are the objects and the edges are the relationships between them.
+
+A **regular graph** is a graph where each vertex has the same number of edges. An example of a regular graph is Facebook friends. If Bob is a friend of Carol, then Carol is also a friend of Bob.
+
+## In Class Programming (Part – 1):
+
 
     Logger.getLogger("org").setLevel(Level.ERROR)
     val spark = SparkSession.builder().appName("GraphFrameApplication").master("local[*]").getOrCreate()
