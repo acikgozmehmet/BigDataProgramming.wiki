@@ -29,9 +29,12 @@ A **regular graph** is a graph where each vertex has the same number of edges. A
     val trip_df = spark.read.format("csv").option("header", true).load("data/201508_trip_data.csv")
     trip_df.show(10)
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/1.png)
 
 ### 2.	Concatenate chunks into list & convert to Data Frame
     station_df.select(concat(col("lat"), lit(","), col("long")).as("lat_long")).show(10, false);
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/2_1.png)
 
 ### 3.	Remove duplicates
     val stationDF = station_df.dropDuplicates()
