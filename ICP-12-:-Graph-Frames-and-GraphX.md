@@ -56,6 +56,8 @@ A **regular graph** is a graph where each vertex has the same number of edges. A
     stationDF.show(10, false)
     renamed_tripDF.show(10, false)
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/3.png)
+
 ### 6.	Create vertices
     val vertices = stationDF.select(col("station_id").as("id"),
       col("name"),
