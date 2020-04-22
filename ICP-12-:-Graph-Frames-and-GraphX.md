@@ -71,6 +71,8 @@ A **regular graph** is a graph where each vertex has the same number of edges. A
     edges.show(10, false)
 
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/4.png)
+
     val g = GraphFrame(vertices, edges)
 
 ### 7.	Show some vertices
