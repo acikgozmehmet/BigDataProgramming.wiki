@@ -89,10 +89,14 @@ A **regular graph** is a graph where each vertex has the same number of edges. A
     val in_Degree = g.inDegrees
     in_Degree.orderBy(desc("inDegree")).show(8, false)
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/7.png)
+
 ### 10.	Vertex out-Degree
     val out_Degree = g.outDegrees
     out_Degree.show(10)
     vertices.join(out_Degree, Seq("id")).show(10)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/8.png)
 
 ### 11.	Apply the motif findings.
     val motifs = g.find("(a)-[ab]->(b); (b)-[bc]->(c); (c)-[ca]->(a)").show(20, false)
