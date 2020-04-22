@@ -17,6 +17,7 @@ A **regular graph** is a graph where each vertex has the same number of edges. A
 ## In Class Programming :
 ## Part – 1
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/0.png)
 
     Logger.getLogger("org").setLevel(Level.ERROR)
     val spark = SparkSession.builder().appName("GraphFrameApplication").master("local[*]").getOrCreate()
