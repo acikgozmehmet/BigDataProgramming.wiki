@@ -130,9 +130,9 @@ A **regular graph** is a graph where each vertex has the same number of edges. A
           g.edges.write.mode("overwrite").parquet("output_edges")
 
 
-
     spark.stop()
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/13.png)
 
 
 References:
