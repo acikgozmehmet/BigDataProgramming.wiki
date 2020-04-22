@@ -99,7 +99,11 @@ A **regular graph** is a graph where each vertex has the same number of edges. A
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/8.png)
 
 ### 11.	Apply the motif findings.
-    val motifs = g.find("(a)-[ab]->(b); (b)-[bc]->(c); (c)-[ca]->(a)").show(20, false)
+    val motifs = g.find("(a)-[ab]->(b); (b)-[bc]->(c); (c)-[ca]->(a)").show(10, false)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/9.png)
+
+
 
 ##     Bonus
 ###    1.Vertex degree
