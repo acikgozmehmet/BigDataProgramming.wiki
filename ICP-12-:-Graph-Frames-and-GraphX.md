@@ -109,8 +109,12 @@ A **regular graph** is a graph where each vertex has the same number of edges. A
 ###    1.Vertex degree
           g.degrees.show(10)
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/10.png)
+
 ###    2. what are the most common destinations in the dataset from location to location.
           g.edges.groupBy("src", "dst").count().orderBy(desc("count")).show(10)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/11.png)
 
 ###    3. what is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
           val df1 = in_Degree.orderBy(desc("inDegree"))
@@ -119,11 +123,12 @@ A **regular graph** is a graph where each vertex has the same number of edges. A
                            .selectExpr("id", "double(inDegree)/double(outDegree) as degreeRatio")
           df.orderBy(desc("degreeRatio")).limit(10).show(5, false)
 
-
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/12.png)
 
 ###    4.Save graphs generated to a file.
-          g.vertices.write.parquet("output_vertices")
-          g.edges.write.parquet("output_edges")
+          g.vertices.write.mode("overwrite").parquet("output_vertices")
+          g.edges.write.mode("overwrite").parquet("output_edges")
+
 
 
     spark.stop()
