@@ -19,6 +19,10 @@ A **regular graph** is a graph where each vertex has the same number of edges. A
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/0.png)
 
+[Please click on the link to reach to the source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/SourceCode/SparkGraphframe/src/main/scala/icp12/GraphFramesExercise.scala)
+
+Let's look into the code in details ...
+
     Logger.getLogger("org").setLevel(Level.ERROR)
     val spark = SparkSession.builder().appName("GraphFrameApplication").master("local[*]").getOrCreate()
 
