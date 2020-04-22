@@ -78,9 +78,12 @@ A **regular graph** is a graph where each vertex has the same number of edges. A
 ### 7.	Show some vertices
     g.vertices.select("*").orderBy("landmark").show()
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/5.png)
 
 ### 8.	Show some edges
     g.edges.groupBy("src", "StartStation", "dst", "EndStation").count().orderBy(desc("count")).show(10)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/6.png)
 
 ### 9.	Vertex in-Degree
     val in_Degree = g.inDegrees
