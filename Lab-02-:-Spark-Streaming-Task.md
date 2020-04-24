@@ -1,7 +1,7 @@
 # Lab 2: Spark Streaming Task
 ## Table of Contents:
 ### Objectives
-### Question-3: Use Case: Perform Word-Count on Twitter Streaming Data using Spark.
+### Use Case: Perform Word-Count on Twitter Streaming Data using Spark.
 ***
 ## Overview
 
