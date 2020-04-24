@@ -11,3 +11,9 @@ In order to count hashtags, we'll tokenize every Twitter message in order  to ge
 * We filter out all rows that are nonTag words.
 * We group by window and count the hashtags within the window interval. We use a window size of 50 secs and sliding interval of 30 seconds so that we will see the trends at 50 second interval.
 * Finally, within every window we group by the tags and count the frequency of every hashtag in a descending order. 
+
+
+
+References:
+https://www.tweepy.org/
+Structured Streaming in Apache Spark 2, PluralSight Course by Janani Ravi
