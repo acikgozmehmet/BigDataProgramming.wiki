@@ -1,4 +1,14 @@
 # Lab 2: Spark Streaming Task
+## Table of Contents:
+### Objectives
+### Question-3: Use Case: Perform Word-Count on Twitter Streaming Data using Spark.
+***
+## Overview
+
+Spark Streaming is an extension of the core Spark API that enables scalable, high-throughput, fault-tolerant stream processing of live data streams. Data can be ingested from many sources like Kafka, Flume, Kinesis, or TCP sockets, and can be processed using complex algorithms expressed with high-level functions like map, reduce, join and window. Finally, processed data can be pushed out to filesystems, databases, and live dashboards.
+
+Internally, it works as follows. Spark Streaming receives live input data streams and divides the data into batches, which are then processed by the Spark engine to generate the final stream of results in batches.
+
 ## Count Hashtags in a Twitter Stream Using Windows.
 
 We can implement word count algorithm on Twitter messages with static and dynamic approaches. The static approach is to pass all the tweets and perform the word count from the beginning of the time we started the Spark application. However, this would approach is not most accurate one since Twitter messages are time-bounded and they have a trend. The other approach is to use window operations in order to find the trends in Twitter messages. Here we will implement the second approach.
@@ -41,3 +51,5 @@ In order to count hashtags, we'll tokenize every Twitter message in order  to ge
 * https://www.tweepy.org/
 
 * Structured Streaming in Apache Spark 2, PluralSight Course by Janani Ravi
+
+* https://spark.apache.org/docs/latest/streaming-programming-guide.html
