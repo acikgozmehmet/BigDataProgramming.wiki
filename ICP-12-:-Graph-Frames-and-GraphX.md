@@ -146,7 +146,7 @@ Let's look into the code in details ...
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-12/Documentation/13.png)
 
 
-References:
+**References:**
 
 https://spark.apache.org/docs/latest/graphx-programming-guide.html
 https://www.edureka.co/blog/spark-graphx/
