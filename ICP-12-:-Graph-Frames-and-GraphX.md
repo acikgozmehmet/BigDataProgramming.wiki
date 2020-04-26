@@ -14,6 +14,12 @@ A **directed graph** is a graph where the edges have a direction associated with
 
 A **regular graph** is a graph where each vertex has the same number of edges. An example of a regular graph is Facebook friends. If Bob is a friend of Carol, then Carol is also a friend of Bob.
 
+## Installation requirements
+Required dependency Graphx, GraphFrame
+
+## Limitations:
+The biggest limitation of the Spark GraphX library is that its API is not fully supported with popular programming languages such as Python and R. 
+
 ## In Class Programming :
 ## Part – 1
 
@@ -145,3 +151,5 @@ References:
 https://spark.apache.org/docs/latest/graphx-programming-guide.html
 https://www.edureka.co/blog/spark-graphx/
 https://mapr.com/blog/how-get-started-using-apache-spark-graphx-scala/
+https://hub.packtpub.com/working-with-sparks-graph-processing-library-graphframes/
+https://pysparktutorial.blogspot.com/2017/10/graphframes-pyspark.html
