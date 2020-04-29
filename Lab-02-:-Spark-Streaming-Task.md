@@ -34,6 +34,7 @@ In order to count hashtags, we'll tokenize every Twitter message in order  to ge
 
 [Please feel free to click o the link to reach the code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Lab2/SourceCode/CountHashtagsWithWindow.py)
 
+## Implementation:
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Lab2/Documentation/1.png)
 
