@@ -9,7 +9,7 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
 
 Internally, it works as follows. Spark Streaming receives live input data streams and divides the data into batches, which are then processed by the Spark engine to generate the final stream of results in batches.
 
-## Objective:
+### Objective:
 * Perform Word-Count on Twitter Streaming Data using Spark
 
 ## Count Hashtags in a Twitter Stream Using Windows.
