@@ -232,10 +232,44 @@ o	Diagrams for results with detailed explanation
 # Project Management
 o	Implementation status report 
            Work completed (should be >= 85%): 
-•	   Description
-•	   Responsibility (Task, Person)
-•	   Contributions (members/percentage)
-o	Work to be completed (Little modification of results for better accuracy and report)
+### Responsibility (Task, Person)
+**Data collection**  
+1. Analysing Streaming API and Twitter Developer Access - Jonathan (100 %)
+
+2. Data Streaming Code   - Jonathan (100 %)
+
+3. Documentation - Mehmet (50 %) Jonathan (50 %)
+
+**Data Cleaning**
+1. Data Cleaning code - Jonathan ( 70 %) Mehmet (30 %)
+
+2. Data Merging       -  Mehmet (100%)
+
+3. Documentation      -  Mehmet (50%) Jonathan (50%)
+
+**Sentiment Analysis**
+1. Algorithm Analysis & Design - Mehmet (100 %)
+
+2. Coding - Mehmet (100 %)
+3. Visualization - Mehmet (100 %)
+4. Documentation - Mehmet (100 %)
+
+**Data Analysis and Visualization**  
+1. Algorithm Analysis & Design - Mehmet (80 %), Jonathan (20 %)
+2. Coding - Mehmet (100 %)
+3. Visualization - Mehmet (100 %)
+
+**MapReduce Framework**
+1. Design for Mapper, Reducer, Main & Distributed Cache - Jonathan (100 %)
+
+2.Coding for Mapper  - Jonathan (100 %)
+
+3.Coding for Reducer - Jonathan (100 %)
+
+4.Documentation - Jonathan (100 %)
+
+### Work to be completed 
+
 •	   Description
 •	   Responsibility (Task, Person)
 •	   Issues/Concerns
