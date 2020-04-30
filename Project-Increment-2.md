@@ -271,7 +271,7 @@ o	Implementation status report
 
 **MapReduce Framework**
 
-1. Design for Mapper, Reducer, Main - Jonathan (100 %)
+1. Design for Mapper, Reducer, Main - Jonathan (80 %),  Mehmet (20%)
 
 2. Coding for Mapper  - Jonathan (100 %)
 
