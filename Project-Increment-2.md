@@ -14,7 +14,8 @@ With the work in Phase 2, some extra analysis are performed in SparkSQL and visu
 # Model
  The flow of the model starts with creation of Twitter Developer account to stream the Twitter data. The Twitter data is collected with the Twitter4j library by filtering "English" language to have a unique language in the data. This approach saves valuable time in cleaning the data. Then the data is stored in HDFS file system for further analysis. A set of Map-Reduce algorithm is implemented in order to get the preliminary insight of the data which will be used in the modelling part of the flow.
 
-o	Workflow diagram with explanation
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/flowDiagram.jpg)
+
 # Dataset
 o	Detailed description of Dataset
 o	Detail design of Features with diagram
