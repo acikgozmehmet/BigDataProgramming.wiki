@@ -203,9 +203,7 @@ The countries which Tweets are coming from is important because, it shows the co
         txt = re.sub('https?://[A-Za-z0-9./]+', '', str(txt))  # replace URLs
         txt = re.sub("[^a-zA-Z]", " ", str(txt))  # replace hashtags
         df.at[i, "full_text"] = txt
-        # print(txt)
         sentiment_score = afinn.score(txt)
-        # print("score", sentiment_score)
         if sentiment_score > 0:
             positive = positive + 1
         elif sentiment_score < 0 :
