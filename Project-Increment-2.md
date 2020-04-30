@@ -39,7 +39,15 @@ Here are some of the Spark SQL features:
 
 We used the following queries in SparkSQL in order to better understand the data that will eventually help us in building the model.
 
-### Top 10 Countries where Twitter messages are tweeted.
+
+    spark = SparkSession.builder.appName("Twitter PySpark Application").master("local[*]").getOrCreate()
+    spark.sparkContext.setLogLevel("ERROR")
+    tweetsDF = spark.read.json("all.txt", multiLine=False)
+    tweetsDF.createOrReplaceTempView("table")
+
+### 1. Top 10 Countries where Twitter messages are tweeted.
+The countries which Tweets are coming from is an important because, it shows the countries which are struggling with the COVID19 pandemic. It also provides information people's feelings about the pandemic. When we analyze the data USA being the first country; India, Australia and Great Britain are the next countries. 
+
 
     number_of_tweets_from_null_country = sum(spark.sql("SELECT COUNT(*) as count FROM table WHERE place.country_code IS NULL").collect()[0])
     tweets_from_country = spark.sql("SELECT place.country_code, COUNT(*) AS count FROM table WHERE place.country_code IS NOT NULL GROUP BY place.country_code ORDER BY count DESC")
@@ -59,6 +67,7 @@ We used the following queries in SparkSQL in order to better understand the data
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/country.png)
 
 ### Tweets Distribution in USA 
+
 
     tweets_from_USA = spark.sql("SELECT user.location, COUNT(*) AS count FROM table WHERE user.location LIKE '%USA%' GROUP BY user.location ORDER BY count DESC")
     labels = tweets_from_USA.toPandas()["location"].values.tolist()[:10]
