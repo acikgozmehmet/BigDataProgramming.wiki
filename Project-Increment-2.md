@@ -183,6 +183,49 @@ The countries which Tweets are coming from is important because, it shows the co
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/verified_users.png)
 
+
+### Sentiment Analysis
+
+
+
+    import re
+    from afinn import Afinn
+
+    df = tweetsDF.select("full_text").toPandas()
+    afinn = Afinn()
+    positive = 0;
+    neutral = 0
+    negative = 0;
+    for i in range(len(df)):
+        txt = df.loc[i]["full_text"]
+        txt = re.sub(r'@[A-Z0-9a-z_:]+', '', str(txt))  # replace username-tags
+        txt = re.sub(r'^[RT]+', '', str(txt))  # replace RT-tags
+        txt = re.sub('https?://[A-Za-z0-9./]+', '', str(txt))  # replace URLs
+        txt = re.sub("[^a-zA-Z]", " ", str(txt))  # replace hashtags
+        df.at[i, "full_text"] = txt
+        # print(txt)
+        sentiment_score = afinn.score(txt)
+        # print("score", sentiment_score)
+        if sentiment_score > 0:
+            positive = positive + 1
+        elif sentiment_score < 0 :
+            negative = negative + 1
+        else:
+            neutral = negative + 1
+
+    labels = ["Positive" , "Negative", "Neutral"]
+    sizes = [positive, negative, neutral]
+    explode = (0, 0.1, 0)  # only "explode" the 2nd slice (i.e. 'Hogs')
+
+    fig1, ax1 = plt.subplots()
+    ax1.pie(sizes, explode=explode, labels=labels, autopct='%1.1f%%', shadow=False, startangle=90)
+    ax1.axis('equal')  # Equal aspect ratio ensures that pie is drawn as a circle.
+    plt.title("Sentiment Analysis")
+    plt.savefig(plots_folder + filename + ".png", dpi=1200)
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/SentimentAnalysis.png)
+
+
 o	Data Pre-processing through integration of lectures (at least 4) from module 1 and 2
 o	Graph model with explanation
 # Implementation
