@@ -41,33 +41,136 @@ We used the following queries in SparkSQL in order to better understand the data
 
 ### Top 10 Countries where Twitter messages are tweeted.
 
+    number_of_tweets_from_null_country = sum(spark.sql("SELECT COUNT(*) as count FROM table WHERE place.country_code IS NULL").collect()[0])
+    tweets_from_country = spark.sql("SELECT place.country_code, COUNT(*) AS count FROM table WHERE place.country_code IS NOT NULL GROUP BY place.country_code ORDER BY count DESC")
+
+    x = tweets_from_country.toPandas()["country_code"].values.tolist()[:10]
+    number_of_tweets_from_country = tweets_from_country.toPandas()["count"].values.tolist()
+    y = number_of_tweets_from_country[:10]
+
+    print('number of all tweets', sum(number_of_tweets_from_country) + number_of_tweets_from_null_country)  # To test
+
+    plt.rcParams.update({'axes.titlesize': 'small'})
+    plt.barh(x, y, color='red')
+    plt.title("Top 10 Country Codes Available In Tweets")
+    plt.ylabel("Countries")
+    plt.xlabel("Number of Tweets")
+
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/country.png)
 
 ### Tweets Distribution in USA 
+
+    tweets_from_USA = spark.sql("SELECT user.location, COUNT(*) AS count FROM table WHERE user.location LIKE '%USA%' GROUP BY user.location ORDER BY count DESC")
+    labels = tweets_from_USA.toPandas()["location"].values.tolist()[:10]
+    sizes = tweets_from_USA.toPandas()["count"].values.tolist()[:10]
+    explode = (0.1, 0, 0, 0, 0, 0, 0, 0, 0, 0)  # only "explode" the 1st slice
+    fig1, ax1 = plt.subplots()
+    ax1.pie(sizes, explode=explode, labels=labels, autopct='%1.1f%%', shadow=False, startangle=90)
+    ax1.axis('equal')  # Equal aspect ratio ensures that pie is drawn as a circle.
+
+    plt.title("Tweets Distribution in USA")
+
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/Tweets_Distribution_in_USA.png)
 
 ### Top 10 Tweeters 
 
+    tweets_dist_person = spark.sql(Select  user.id_str, COUNT(user.id_str) AS count from table WHERE user.id_str is not null GROUP BY user.id_str ORDER BY count DESC")
+    x = tweets_dist_person.toPandas()["id_str"].values.tolist()[:10]
+    y = tweets_dist_person.toPandas()["count"].values.tolist()[:10]
+
+    figure = plt.figure()
+    axes = figure.add_axes([0.35, 0.1, 0.60, 0.85])
+    plt.barh(x, y, color='blue')
+    plt.title("Top 10 Tweeters")
+    plt.ylabel("User id")
+    plt.xlabel("Number of Tweets")
+
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/people_tweets_most.png)
 
 ### Top 10 People Who Have Most Friends
+
+    friendsCountDF = spark.sql("select user.screen_name, user.friends_count  AS friendsCount from table where (user.id_str, created_at) in (select user.id_str, max(created_at) as created_at from table group by user.id_str ) ORDER BY friendsCount DESC")
+    x = friendsCountDF.toPandas()["screen_name"].values.tolist()[:10]
+    y = friendsCountDF.toPandas()["friendsCount"].values.tolist()[:10]
+
+    figure = plt.figure()
+    axes = figure.add_axes([0.3, 0.1, 0.65, 0.85])
+    plt.rcParams.update({'axes.titlesize': 'small'})
+    plt.barh(x, y, color='green')
+    plt.title("Top 10 People Who Have Most Friends")
+    plt.ylabel("Screen Name")
+    plt.xlabel("Number of Friends")
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/people_with_most_friends.png)
 
 ### Hashtags Distribution
 
+    hashtagsDF = spark.sql("SELECT hashtags, COUNT(*) AS count FROM (SELECT explode(entities.hashtags.text) AS hashtags FROM table) WHERE hashtags IS NOT NULL GROUP BY hashtags ORDER BY count DESC")
+
+    labels = hashtagsDF.toPandas()["hashtags"].values.tolist()[:10]
+    sizes = hashtagsDF.toPandas()["count"].values.tolist()[:10]
+    fig1, ax1 = plt.subplots()
+    ax1.pie(sizes, labels=labels, autopct='%1.1f%%', shadow=False, startangle=90)
+    ax1.axis('equal')  # Equal aspect ratio ensures that pie is drawn as a circle.
+    plt.title("Hashtags Distribution")
+
+
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/hashtags_distribution.png)
 
 ### Tweet Distribution according to time-Time series
+
+    tweet_distributionDF1 = spark.sql("SELECT SUBSTRING(created_at,12,5) as time_in_hour, COUNT(*) AS count FROM table GROUP BY time_in_hour ORDER BY time_in_hour ")
+    from pyspark.sql import functions as F
+    tweet_distributionDF = tweet_distributionDF1.filter(F.col("count") > 2)
+
+    x = pandas.to_numeric(tweet_distributionDF.toPandas()["time_in_hour"].str[:2].tolist()) + pandas.to_numeric(
+        tweet_distributionDF.toPandas()["time_in_hour"].str[3:5].tolist()) / 60
+    y = tweet_distributionDF.toPandas()["count"].values.tolist()
+
+    tick_spacing = 1
+    fig, ax = plt.subplots(1, 1)
+    ax.plot(x, y)
+    ax.xaxis.set_major_locator(ticker.MultipleLocator(tick_spacing))
+
+    plt.title("Tweets Distribution By Minute")
+    plt.xlabel("Hours (UTC)")
+    plt.ylabel("Number of Tweets")
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/tweets_distributionPerMinute.png)
 
 ### Top 10 Devices Used in the Tweets
 
+    df = spark.sql("SELECT source, COUNT(*) AS  total_count FROM table WHERE source IS NOT NULL GROUP BY source ORDER BY total_count DESC")
+    first = df.toPandas()["source"].str.index(">") + 1
+    last = df.toPandas()["source"].str.index("</a>")
+
+    text = df.toPandas()["source"].values.tolist()[:10]
+    x = []
+    for i in range(len(text)):
+        x.append(text[i][first[i]:last[i]])
+
+    y = df.toPandas()["total_count"].values.tolist()[:10]
+
+    figure = plt.figure()
+    axes = figure.add_axes([0.3, 0.1, 0.65, 0.85])
+    plt.barh(x, y, color='blue')
+    plt.ylabel("Device name")
+    plt.xlabel("Number of Devices")
+    plt.title("Top Devices Used in the Tweets")
+
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/devices.png)
 
 ### Tweets by Verified & Unverified Users
+    verified_usersDF = spark.sql("SELECT user.verified, COUNT(*) AS count FROM table  GROUP BY user.verified ORDER BY user.verified ASC")
+
+    labels = verified_usersDF.toPandas()["verified"].values.tolist()[:2]
+    sizes = verified_usersDF.toPandas()["count"].values.tolist()[:2]
+    explode = (0, 0.1)  # only "explode" the 2nd slice (i.e. 'Hogs')
+    fig1, ax1 = plt.subplots()
+    ax1.pie(sizes, explode=explode, labels=labels, autopct='%1.1f%%', shadow=False, startangle=90)
+    ax1.axis('equal')  # Equal aspect ratio ensures that pie is drawn as a circle.
+    plt.title("Tweets by Verified & Unverified Users")
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/verified_users.png)
 
