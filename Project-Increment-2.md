@@ -260,6 +260,7 @@ o	Implementation status report
 3. Visualization - Mehmet (100 %)
 
 **MapReduce Framework**
+
 1. Design for Mapper, Reducer, Main & Distributed Cache - Jonathan (100 %)
 
 2.Coding for Mapper  - Jonathan (100 %)
@@ -271,7 +272,9 @@ o	Implementation status report
 ### Work to be completed 
 
 •	   Description
+
 •	   Responsibility (Task, Person)
+
 •	   Issues/Concerns
 
 # References/Bibliography
