@@ -18,8 +18,59 @@ With the work in Phase 2, some extra analysis are performed in SparkSQL and visu
 
 # Dataset
 o	Detailed description of Dataset
+
+The data set used in this project is collected on between 2.30-6.51 UTC on March 13 and March 14. The data set contains almost 200.000 tweets.  
+  
 o	Detail design of Features with diagram
 #	Analysis of data
+As we all know, Hadoop and the MapReduce frameworks have been around for a long time now in big data analytics. But these frameworks require a lot of read-write operations on a hard disk which makes it very expensive in terms of time and speed. 
+
+Apache Spark is the most effective data processing framework in enterprises today. It’s true that the cost of Spark is high as it requires a lot of RAM for in-memory computation but it’s still a hot favorite among Data Scientists and Big Data Engineers.
+
+Spark SQL is an amazing blend of relational processing and Spark’s functional programming. It provides support for various data sources and makes it possible to make SQL queries, resulting in a very powerful tool for analyzing structured data at scale.
+
+Here are some of the Spark SQL features:
+
+* Query Structure Data within Spark Programs
+* Compatible with Hive
+* One Way to Access Data
+* Performance and Scalability
+* User-Defined Functions
+
+We used the following queries in SparkSQL in order to better understand the data that will eventually help us in building the model.
+
+### Top 10 Countries where Twitter messages are tweeted.
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/country.png)
+
+### Tweets Distribution in USA 
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/Tweets_Distribution_in_USA.png)
+
+### Top 10 Tweeters 
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/people_tweets_most.png)
+
+### Top 10 People Who Have Most Friends
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/people_with_most_friends.png)
+
+### Hashtags Distribution
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/hashtags_distribution.png)
+
+### Tweet Distribution according to time-Time series
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/tweets_distributionPerMinute.png)
+
+### Top 10 Devices Used in the Tweets
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/devices.png)
+
+### Tweets by Verified & Unverified Users
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/verified_users.png)
+
 o	Data Pre-processing through integration of lectures (at least 4) from module 1 and 2
 o	Graph model with explanation
 # Implementation
@@ -41,4 +92,4 @@ o	Work to be completed (Little modification of results for better accuracy and r
 # References/Bibliography
 
 https://github.com/JAWolfe04/CS5590-Group-Project/wiki
-
+https://www.analyticsvidhya.com/blog/2020/02/hands-on-tutorial-spark-sql-analyze-data/
