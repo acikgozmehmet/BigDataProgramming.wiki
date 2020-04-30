@@ -12,7 +12,8 @@ The work presented in this document is an extension of the previous work (Increm
 
 With the work in Phase 2, some extra analysis are performed in SparkSQL and visualized by cutting edge technologies available. With the in-depth analysis of data set, a classification model is going to be built by finding the correlation between some fields in schema of data set. 
 # Model
-o       Architecture Diagram with explanation
+ The flow of the model starts with creation of Twitter Developer account to stream the Twitter data. The Twitter data is collected with the Twitter4j library by filtering "English" language to have a unique language in the data. This approach saves valuable time in cleaning the data. Then the data is stored in HDFS file system for further analysis. A set of Map-Reduce algorithm is implemented in order to get the preliminary insight of the data which will be used in the modelling part of the flow.
+
 o	Workflow diagram with explanation
 # Dataset
 o	Detailed description of Dataset
