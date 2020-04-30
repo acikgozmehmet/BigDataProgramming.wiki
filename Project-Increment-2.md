@@ -39,6 +39,9 @@ Here are some of the Spark SQL features:
 
 We used the following queries in SparkSQL in order to better understand the data that will eventually help us in building the model. We used some other cutting edges tools such as pandas, matplotlib in addition to Apache Spark.
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/analysis.png)
+
+
     spark = SparkSession.builder.appName("Twitter PySpark Application").master("local[*]").getOrCreate()
     spark.sparkContext.setLogLevel("ERROR")
     tweetsDF = spark.read.json("all.txt", multiLine=False)
