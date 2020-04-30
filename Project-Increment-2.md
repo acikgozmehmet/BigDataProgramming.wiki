@@ -37,8 +37,7 @@ Here are some of the Spark SQL features:
 * Performance and Scalability
 * User-Defined Functions
 
-We used the following queries in SparkSQL in order to better understand the data that will eventually help us in building the model.
-
+We used the following queries in SparkSQL in order to better understand the data that will eventually help us in building the model. We used some other cutting edges tools such as pandas, matplotlib in addition to Apache Spark.
 
     spark = SparkSession.builder.appName("Twitter PySpark Application").master("local[*]").getOrCreate()
     spark.sparkContext.setLogLevel("ERROR")
@@ -186,11 +185,10 @@ The countries which Tweets are coming from is important because, it shows the co
 
 ### Sentiment Analysis
 
-
+The AFINN lexicon is perhaps one of the simplest and most popular lexicons that can be used extensively for sentiment analysis. AFINN is basically a list of words rated with an integer value between minus five (negative) and plus five (positive) and zero (neutral). Before we use the python Afinn library for determining sentiment in the tweets, we cleared the special characters, emojis, RT and web sites links and used the cleared text to get the score in sentiment analysis. 
 
     import re
     from afinn import Afinn
-
     df = tweetsDF.select("full_text").toPandas()
     afinn = Afinn()
     positive = 0;
