@@ -226,6 +226,13 @@ The AFINN lexicon is perhaps one of the simplest and most popular lexicons that 
 
 
 o	Data Pre-processing through integration of lectures (at least 4) from module 1 and 2
+
+
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/dataset_schema.png)
+
+
+
 o	Graph model with explanation
 # Implementation
 o	Algorithms / Pseudocode
