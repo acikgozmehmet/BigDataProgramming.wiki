@@ -8,7 +8,9 @@ The advances in science and technology have made the modern lifestyle more inter
 Besides this personal use of Twitter, it also provides valuable information about the global threats such as COVID19 pandemic. We believe that Twitter messages provide instant pictures of threat that will shed light to unseen part of the pandemic. 
 
 # Background
-o	Related work for your topic with linked references
+The work presented in this document is an extension of the previous work (Increment-1). The previous work included analysis of data set, implementing Map-Reduce to get some insight of the data and sentiment analysis in Hive.
+
+With the work in Phase 2, some extra analysis are performed in SparkSQL and visualized by cutting edge technologies available. With the in-depth analysis of data set, a classification model is going to be built by finding the correlation between some fields in schema of data set. 
 # Model
 o       Architecture Diagram with explanation
 o	Workflow diagram with explanation
@@ -36,4 +38,5 @@ o	Work to be completed (Little modification of results for better accuracy and r
 
 # References/Bibliography
 
+https://github.com/JAWolfe04/CS5590-Group-Project/wiki
 
