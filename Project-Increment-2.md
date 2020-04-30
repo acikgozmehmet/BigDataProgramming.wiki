@@ -46,7 +46,7 @@ We used the following queries in SparkSQL in order to better understand the data
     tweetsDF.createOrReplaceTempView("table")
 
 ### 1. Top 10 Countries where Twitter messages are tweeted.
-The countries which Tweets are coming from is an important because, it shows the countries which are struggling with the COVID19 pandemic. It also provides information people's feelings about the pandemic. When we analyze the data USA being the first country; India, Australia and Great Britain are the next countries. 
+The countries which Tweets are coming from is important because, it shows the countries which are struggling with the COVID19 pandemic. It also provides information people's feelings about the pandemic. When we analyze the data USA being the first country; India, Australia and Great Britain are the next countries. 
 
 
     number_of_tweets_from_null_country = sum(spark.sql("SELECT COUNT(*) as count FROM table WHERE place.country_code IS NULL").collect()[0])
@@ -66,7 +66,7 @@ The countries which Tweets are coming from is an important because, it shows the
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/country.png)
 
-### Tweets Distribution in USA 
+### 2. Tweets Distribution in USA 
 
 
     tweets_from_USA = spark.sql("SELECT user.location, COUNT(*) AS count FROM table WHERE user.location LIKE '%USA%' GROUP BY user.location ORDER BY count DESC")
@@ -82,7 +82,7 @@ The countries which Tweets are coming from is an important because, it shows the
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/Tweets_Distribution_in_USA.png)
 
-### Top 10 Tweeters 
+### 3. Top 10 Tweeters 
 
     tweets_dist_person = spark.sql(Select  user.id_str, COUNT(user.id_str) AS count from table WHERE user.id_str is not null GROUP BY user.id_str ORDER BY count DESC")
     x = tweets_dist_person.toPandas()["id_str"].values.tolist()[:10]
@@ -97,7 +97,7 @@ The countries which Tweets are coming from is an important because, it shows the
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/people_tweets_most.png)
 
-### Top 10 People Who Have Most Friends
+###  4. Top 10 People Who Have Most Friends
 
     friendsCountDF = spark.sql("select user.screen_name, user.friends_count  AS friendsCount from table where (user.id_str, created_at) in (select user.id_str, max(created_at) as created_at from table group by user.id_str ) ORDER BY friendsCount DESC")
     x = friendsCountDF.toPandas()["screen_name"].values.tolist()[:10]
@@ -113,7 +113,7 @@ The countries which Tweets are coming from is an important because, it shows the
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/people_with_most_friends.png)
 
-### Hashtags Distribution
+### 5. Hashtags Distribution
 
     hashtagsDF = spark.sql("SELECT hashtags, COUNT(*) AS count FROM (SELECT explode(entities.hashtags.text) AS hashtags FROM table) WHERE hashtags IS NOT NULL GROUP BY hashtags ORDER BY count DESC")
 
@@ -127,7 +127,7 @@ The countries which Tweets are coming from is an important because, it shows the
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/hashtags_distribution.png)
 
-### Tweet Distribution according to time-Time series
+### 6. Tweet Distribution according to time-Time series
 
     tweet_distributionDF1 = spark.sql("SELECT SUBSTRING(created_at,12,5) as time_in_hour, COUNT(*) AS count FROM table GROUP BY time_in_hour ORDER BY time_in_hour ")
     from pyspark.sql import functions as F
@@ -148,7 +148,7 @@ The countries which Tweets are coming from is an important because, it shows the
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/tweets_distributionPerMinute.png)
 
-### Top 10 Devices Used in the Tweets
+### 7. Top 10 Devices Used in the Tweets
 
     df = spark.sql("SELECT source, COUNT(*) AS  total_count FROM table WHERE source IS NOT NULL GROUP BY source ORDER BY total_count DESC")
     first = df.toPandas()["source"].str.index(">") + 1
@@ -170,7 +170,7 @@ The countries which Tweets are coming from is an important because, it shows the
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/Project-Increment-2/Documentation/devices.png)
 
-### Tweets by Verified & Unverified Users
+### 8. Tweets by Verified & Unverified Users
     verified_usersDF = spark.sql("SELECT user.verified, COUNT(*) AS count FROM table  GROUP BY user.verified ORDER BY user.verified ASC")
 
     labels = verified_usersDF.toPandas()["verified"].values.tolist()[:2]
