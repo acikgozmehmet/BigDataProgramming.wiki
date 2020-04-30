@@ -261,13 +261,13 @@ o	Implementation status report
 
 **MapReduce Framework**
 
-1. Design for Mapper, Reducer, Main & Distributed Cache - Jonathan (100 %)
+1. Design for Mapper, Reducer, Main - Jonathan (100 %)
 
-2.Coding for Mapper  - Jonathan (100 %)
+2. Coding for Mapper  - Jonathan (100 %)
 
-3.Coding for Reducer - Jonathan (100 %)
+3. Coding for Reducer - Jonathan (100 %)
 
-4.Documentation - Jonathan (100 %)
+4. Documentation - Jonathan (100 %)
 
 ### Work to be completed 
 
