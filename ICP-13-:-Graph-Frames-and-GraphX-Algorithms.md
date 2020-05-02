@@ -139,7 +139,7 @@ In our dataset, BFS is applied starting from the root node (beginning station), 
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/B2.png)
 
-References
+## References
 
 https://spark.apache.org/docs/2.2.1/api/java/org/apache/spark/graphx/lib/TriangleCount.html
 https://en.wikipedia.org/wiki/PageRank
