@@ -31,6 +31,9 @@ The biggest limitation of the Spark GraphX library is that its API is not fully 
     val tripDF = spark.read.format("csv").option("header", true).load("data/201508_trip_data.csv")
     tripDF.show(10, truncate = false)
 
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/1-1.png)
+
     val vertices = stationDF.select(col("name").as("id"),
                                     concat(col("lat"), lit(","), col("long")).as("lat_long"),
                                     col("dockcount"),
@@ -52,7 +55,11 @@ The biggest limitation of the Spark GraphX library is that its API is not fully 
     println("edges")
     edges.show(10, truncate = false)
 
-//    Create the graphframe
+
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/1-2.png)
+
+    Create the graphframe
     val g = GraphFrame(vertices, edges)
     g.cache()
 
