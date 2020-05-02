@@ -1,3 +1,25 @@
+# ICP 13: : Graph Frames and GraphX Algorithms
+## Objectives
+* Graph frames
+* Algorithms
+* Implementations
+## Overview
+
+GraphFrames is a package for Apache Spark which provides DataFrame-based Graphs. It provides high-level APIs in Scala, Java, and Python. It aims to provide both the functionality of GraphX and extended functionality taking advantage of Spark DataFrames. This extended functionality includes motif finding, DataFrame-based serialization, and highly expressive graph queries.
+
+### What are GraphFrames?
+* GraphX is to RDDs as GraphFrames are to DataFrames
+* GraphFrames represent graphs: vertices (e.g., users) and edges (e.g., relationships between users). 
+* GraphFrames are based upon Spark DataFrames
+* GraphX are based upon RDDs
+
+### Installation Requirement (Dependency)
+Graphx, GraphFrame
+
+### Limitations:
+The biggest limitation of the Spark GraphX library is that its API is not fully supported with popular programming languages such as Python and R.
+
+### In Class Programming 
     Logger.getLogger("org").setLevel(Level.ERROR)
     val spark = SparkSession.builder().appName("GraphFrameApplication").master("local[*]").getOrCreate()
 
@@ -111,3 +133,4 @@ https://en.wikipedia.org/wiki/PageRank
 https://en.wikipedia.org/wiki/Shortest_path_problem
 https://en.wikipedia.org/wiki/Label_propagation_algorithm
 https://en.wikipedia.org/wiki/Breadth-first_search
+https://graphframes.github.io/graphframes/docs/_site/index.html
