@@ -1,4 +1,4 @@
-# ICP 13: : Graph Frames and GraphX Algorithms
+# ICP 13: Graph Frames and GraphX Algorithms
 ## Objectives
 * Graph frames
 * Algorithms
@@ -19,7 +19,7 @@ Graphx, GraphFrame
 ### Limitations:
 The biggest limitation of the Spark GraphX library is that its API is not fully supported with popular programming languages such as Python and R.
 
-### In Class Programming 
+## In Class Programming 
     Logger.getLogger("org").setLevel(Level.ERROR)
     val spark = SparkSession.builder().appName("GraphFrameApplication").master("local[*]").getOrCreate()
 
