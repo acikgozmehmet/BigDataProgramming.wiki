@@ -59,7 +59,8 @@ The biggest limitation of the Spark GraphX library is that its API is not fully 
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/1-2.png)
 
-    Create the graphframe
+    // Create the graphframe
+
     val g = GraphFrame(vertices, edges)
     g.cache()
 
@@ -78,6 +79,7 @@ The algorithm is relatively straightforward and can be computed in three steps:
     println("Triangles")
     triangleCount.select(col("id"), col("landmark"),col("count")).show(10, false)
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/2.png)
 
 ### 3. Shortest path
 
@@ -88,6 +90,7 @@ The problem of finding the shortest path between two intersections on a road map
     val shortPath = g.shortestPaths.landmarks(Seq("2nd at Folsom", "Townsend at 7th")).run()
     shortPath.show(false)
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/3.png)
 
 
 ### 4. PageRank
@@ -101,9 +104,14 @@ PageRank is a link analysis algorithm and it assigns a numerical weighting to ea
     stationPageRank.vertices.select("id", "pagerank").show(false)
     stationPageRank.edges.select("src", "dst", "weight").show(false)
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/4.png)
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/4-2.png)
+
 ### 5.	Save graphs generated to a file.
     g.vertices.write.mode("overwrite").parquet("icp13_output_vertices")
     g.edges.write.mode("overwrite").parquet("icp13_output_edges")
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/5.png)
 
 ## Bonus
 
@@ -119,6 +127,7 @@ This algorithm is mainly used for Community detection. In our data set, the stat
     val lpa = g.labelPropagation.maxIter(5).run()
     lpa.select("id", "label").show()
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/B1.png)
 
 ### 2.	Apply BFS algorithm
 
@@ -131,7 +140,7 @@ Breadth first search is that, from the root node, visit all the neighbor nodes f
     val pathBFS = g.bfs.fromExpr("id = '2nd at Folsom'").toExpr("dockcount < 15").run()
     pathBFS.show(false)
 
-
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/B2.png)
 
 References
 
