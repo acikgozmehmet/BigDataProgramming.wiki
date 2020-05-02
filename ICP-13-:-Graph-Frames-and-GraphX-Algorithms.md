@@ -116,9 +116,6 @@ PageRank is a link analysis algorithm and it assigns a numerical weighting to ea
 ## Bonus
 
 ### 1.	Apply Label Propagation Algorithm
-Each node in the network is initially assigned to its own community. At every superstep, nodes send their community affiliation to all neighbors and update their state to the mode community affiliation of incoming messages.
-
-LPA is a standard community detection algorithm for graphs. It is very inexpensive computationally, although (1) convergence is not guaranteed and (2) one can end up with trivial solutions (all nodes are identified into a single community).
 
 Label propagation is a semi-supervised machine learning algorithm that assigns labels to previously unlabeled data points. At the start of the algorithm, a (generally small) subset of the data points have labels (or classifications). These labels are propagated to the unlabeled points throughout the course of the algorithm.
 
@@ -133,9 +130,9 @@ This algorithm is mainly used for Community detection. In our data set, the stat
 
 Breadth-first search (BFS) finds the shortest path(s) from one vertex (or a set of vertices) to another vertex (or a set of vertices). The beginning and end vertices are specified as Spark DataFrame expressions.
 
-Breadth-first search (BFS) is an algorithm for traversing or searching tree or graph data structures. It starts at the tree root (or some arbitrary node of a graph, sometimes referred to as a 'search key'), and explores all of the neighbor nodes at the present depth prior to moving on to the nodes at the next depth level.
+BFS is an algorithm for traversing or searching tree or graph data structures. It starts at the tree root (or some arbitrary node of a graph, sometimes referred to as a 'search key'), and explores all of the neighbor nodes at the present depth prior to moving on to the nodes at the next depth level.
 
-Breadth first search is that, from the root node, visit all the neighbor nodes first, before moving to the next layer of nodes. this is graph traversal technique. 
+In our dataset, BFS is applied starting from the root node (beginning station), visit all the neighbor nodes (stations) first , before moving to the next layer of nodes (stations) until the condition is met. It is basically graph traversal technique. 
 
     val pathBFS = g.bfs.fromExpr("id = '2nd at Folsom'").toExpr("dockcount < 15").run()
     pathBFS.show(false)
