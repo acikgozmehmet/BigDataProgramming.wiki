@@ -75,11 +75,12 @@ The algorithm is relatively straightforward and can be computed in three steps:
 * For each edge compute the intersection of the sets and send the count to both vertices.
 * Compute the sum at each vertex and divide by two since each triangle is counted twice.
 
-    val triangleCount = g.triangleCount.run()
 
-    println("Triangles")
+`    val triangleCount = g.triangleCount.run()`
 
-    triangleCount.select(col("id"), col("landmark"),col("count")).show(10, false)
+    `println("Triangles")`
+
+    `triangleCount.select(col("id"), col("landmark"),col("count")).show(10, false)`
 
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/2.JPG)
