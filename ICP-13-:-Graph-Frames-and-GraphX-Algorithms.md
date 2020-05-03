@@ -76,8 +76,11 @@ The algorithm is relatively straightforward and can be computed in three steps:
 * Compute the sum at each vertex and divide by two since each triangle is counted twice.
 
     val triangleCount = g.triangleCount.run()
+
     println("Triangles")
+
     triangleCount.select(col("id"), col("landmark"),col("count")).show(10, false)
+
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/2.JPG)
 
