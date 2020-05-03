@@ -78,9 +78,9 @@ The algorithm is relatively straightforward and can be computed in three steps:
 
 `    val triangleCount = g.triangleCount.run()`
 
-    `println("Triangles")`
+    println("Triangles")
 
-    `triangleCount.select(col("id"), col("landmark"),col("count")).show(10, false)`
+    triangleCount.select(col("id"), col("landmark"),col("count")).show(10, false)
 
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-13/Documentation/2.JPG)
