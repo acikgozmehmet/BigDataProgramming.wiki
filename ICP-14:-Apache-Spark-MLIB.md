@@ -46,7 +46,7 @@ Creating spark session, data loading and data manipulations are exactly same in 
 
         data.printSchema()
 
-1.jpg
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/1.JPG)
 
          // creating categorical label value
          data = data.withColumn("X", F.when(F.col("X") == ' <=50K', 0).when(F.col("X") == ' >50K', 1))
@@ -54,17 +54,16 @@ Creating spark session, data loading and data manipulations are exactly same in 
          data = data.select(data.label.cast("double"),"age", "education-num", "hours-per-week")
          data.show()
 
-2.pg
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/2.png)
 
          assembler = VectorAssembler(inputCols=data.columns[1:], outputCol="features")
          data = assembler.transform(data)
          data.show()
-3.jpg
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/3.png)
 
          // Splitting the data into training and data set
          training, test = data.select("label","features").randomSplit([0.70, 0.30])
-
-
 
 ### a.	Naïve Bayes
          // Create Navie Bayes model and fit the model with training dataset
@@ -89,7 +88,8 @@ Creating spark session, data loading and data manipulations are exactly same in 
         print("Recall", metrics.recall())
         print("F-measure", metrics.fMeasure())
 
-5.jpg
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/NB1.png)
+
 
 
 ### b.	Decision Tree
@@ -115,6 +115,8 @@ Creating spark session, data loading and data manipulations are exactly same in 
        print("Precision", metrics.precision())
        print("Recall", metrics.recall())
        print("F-measure", metrics.fMeasure())
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/DT1.png)
 
 
 
@@ -145,6 +147,9 @@ Creating spark session, data loading and data manipulations are exactly same in 
       print("Recall:", metrics.recall())
       print("F-measure:", metrics.fMeasure())
 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/RF1.png)
+
+
 ### 2.  Clustering:
 
 [Dataset](•	https://archive.ics.uci.edu/ml/datasets/Diabetes+130-US+hospitals+for+years+1999-2008)
@@ -159,13 +164,13 @@ Creating spark session, data loading and data manipulations are exactly same in 
         data = data.select("admission_type_id", "discharge_disposition_id", "admission_source_id", "time_in_hospital", "num_lab_procedures")
         data.show()
 
-2.2
-
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/2.2.png)
 
         assembler = VectorAssembler(inputCols=data.columns, outputCol="features")
         data = assembler.transform(data)
         data.show()
-2.3
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/2.3.png)
+
         // Trains a k-means model.
         kmeans = KMeans().setK(2).setSeed(1)
         model = kmeans.fit(data)
@@ -178,7 +183,7 @@ Creating spark session, data loading and data manipulations are exactly same in 
        for center in centers:
            print(center)
 
-2.4 
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/2.4.png)
 
 ### 3.	Regression:
 
@@ -196,19 +201,20 @@ Creatng spark session and data loading
 
         data.printSchema()
 
-3.1
-
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/3.1.png)
 
 #### a. Linear Regression
 
          data = data.withColumnRenamed("wheel-base","label").select("label", "length", "width", "height")
          data.show()
 
-3.2
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/3.2.png)
+
         assembler = VectorAssembler(inputCols=data.columns[1:], outputCol="features")
         data = assembler.transform(data)
         data.show()
-3.3
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/3.3.png)
+
         lr = LinearRegression(maxIter=10, regParam=0.3, elasticNetParam=0.8)
 
         # Fit the model
@@ -225,14 +231,17 @@ Creatng spark session and data loading
         trainingSummary.residuals.show()
         print("RMSE: %f" % trainingSummary.rootMeanSquaredError)
         print("r2: %f" % trainingSummary.r2)
-3.4
+
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/3.4.png)
+
 
 #### b. Logistic Regression
 
         data = data.withColumn("label", F.when(F.col("num-of-doors") == "four", 1).otherwise(0)).select("label","length", "width","height")
         data.show()
 
-4.1
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/4.1.png)
+
 
        // Create vector assembler for feature columns
        assembler = VectorAssembler(inputCols=data.columns[1:], outputCol="features")
@@ -258,7 +267,8 @@ Creatng spark session and data loading
      print("Multinomial intercepts: " + str(mlr_model.interceptVector))
 
 
-4.2
+![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/4.2.png)
+
 
 References:
 
