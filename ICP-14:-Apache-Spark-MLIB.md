@@ -180,6 +180,84 @@ Creating spark session, data loading and data manipulations are exactly same in 
 
 2.4 
 
+### 3.	Regression:
+
+[Dataset : https://archive.ics.uci.edu/ml/datasets/Automobile](https://archive.ics.uci.edu/ml/datasets/Automobile)
+
+Creatng spark session and data loading
+
+        spark = SparkSession.builder.appName("LinerReg App").getOrCreate()
+        spark.sparkContext.setLogLevel("ERROR")
+
+        // Loading the data
+        data = spark.read.format("csv").option("header", True).option("inferSchema", True).option("delimiter", ",") \
+                               .load("D:\\UMKC\\__Spring2020\\CS5590BDP\\Module-2\\Lesson-7\\MachineLearning\\data\\imports-85.data")
+
+
+        data.printSchema()
+
+3.1
+
+
+#### a. Linear Regression
+
+         data = data.withColumnRenamed("wheel-base","label").select("label", "length", "width", "height")
+         data.show()
+
+3.2
+        assembler = VectorAssembler(inputCols=data.columns[1:], outputCol="features")
+        data = assembler.transform(data)
+        data.show()
+3.3
+        lr = LinearRegression(maxIter=10, regParam=0.3, elasticNetParam=0.8)
+
+        # Fit the model
+        model = lr.fit(data)
+
+        // Print the coefficients and intercept for linear regression
+        print("Coefficients: %s" % str(model.coefficients))
+        print("Intercept: %s" % str(model.intercept))
+
+        // Summarize the model over the training set and print out some metrics
+        trainingSummary = model.summary
+        print("numIterations: %d" % trainingSummary.totalIterations)
+        print("objectiveHistory: %s" % str(trainingSummary.objectiveHistory))
+        trainingSummary.residuals.show()
+        print("RMSE: %f" % trainingSummary.rootMeanSquaredError)
+        print("r2: %f" % trainingSummary.r2)
+3.4
+
+#### b. Logistic Regression
+
+        data = data.withColumn("label", F.when(F.col("num-of-doors") == "four", 1).otherwise(0)).select("label","length", "width","height")
+        data.show()
+
+       // Create vector assembler for feature columns
+       assembler = VectorAssembler(inputCols=data.columns[1:], outputCol="features")
+       data = assembler.transform(data)
+
+       lr = LogisticRegression(maxIter=10, regParam=0.3, elasticNetParam=0.8)
+
+      // Fit the model
+      model = lr.fit(data)
+
+      // Print the coefficients and intercept for logistic regression
+      print("Coefficients: " + str(model.coefficients))
+      print("Intercept: " + str(model.intercept))
+
+      // We can also use the multinomial family for binary classification
+      mlr = LogisticRegression(maxIter=10, regParam=0.3, elasticNetParam=0.8, family="multinomial")
+
+     // Fit the model
+     mlr_model = mlr.fit(data)
+
+     // Print the coefficients and intercepts for logistic regression with multinomial family
+     print("Multinomial coefficients: " + str(mlr_model.coefficientMatrix))
+     print("Multinomial intercepts: " + str(mlr_model.interceptVector))
+
+
+
+
 References:
 
 https://spark.apache.org/docs/latest/ml-guide.html
