@@ -26,7 +26,13 @@ Having said that, Spark is becoming the de-facto platform for building machine l
 ### 1. Classification:
 Dataset: [https://archive.ics.uci.edu/ml/datasets/Adult](https://archive.ics.uci.edu/ml/datasets/Adult)
 
-### a.	Naïve Bayes
+We are using following algorithms against the adult dataset given above. 
+* Naïve Bayes
+* Decision Tree
+* Random Forest
+
+Creating spark session, data loading and data manipulations are exactly same in these algorithms. That's why it is better to show how these steps are implemented in here only once.
+
         // Creating spark session
         spark = SparkSession.builder.appName("DecisionTree App").getOrCreate()
         spark.sparkContext.setLogLevel("ERROR")
@@ -41,8 +47,6 @@ Dataset: [https://archive.ics.uci.edu/ml/datasets/Adult](https://archive.ics.uci
         data.printSchema()
 
 1.jpg
-
-
 
          // creating categorical label value
          data = data.withColumn("X", F.when(F.col("X") == ' <=50K', 0).when(F.col("X") == ' >50K', 1))
@@ -60,6 +64,9 @@ Dataset: [https://archive.ics.uci.edu/ml/datasets/Adult](https://archive.ics.uci
          // Splitting the data into training and data set
          training, test = data.select("label","features").randomSplit([0.70, 0.30])
 
+
+
+### a.	Naïve Bayes
          // Create Navie Bayes model and fit the model with training dataset
          nb = NaiveBayes()
          model = nb.fit(training)
@@ -74,8 +81,6 @@ Dataset: [https://archive.ics.uci.edu/ml/datasets/Adult](https://archive.ics.uci
          // Show model accuracy
          print("Accuracy:\n\n", accuracy)
 
-Accuracy: 0.6580181616372679
-
         // Report
         predAndLabels = pred.select("prediction", "label").rdd
         metrics = MulticlassMetrics(predAndLabels)
@@ -88,8 +93,57 @@ Accuracy: 0.6580181616372679
 
 
 ### b.	Decision Tree
+
+
+        dt =DecisionTreeClassifier()
+        model = dt.fit(training)
+
+       // Predictions
+       pred = model.transform(test)
+
+
+       //Accuracy
+       evaluator = MulticlassClassificationEvaluator()
+       accuracy = evaluator.evaluate(pred)
+       print("Accuracy", accuracy)
+
+
+      //Report
+       predAndLabels = pred.select("prediction", "label").rdd
+       metrics = MulticlassMetrics(predAndLabels)
+       print("Confusion Matrix", metrics.confusionMatrix())
+       print("Precision", metrics.precision())
+       print("Recall", metrics.recall())
+       print("F-measure", metrics.fMeasure())
+
+
+
 ### c.	Random Forest
 
+       // Splitting the data into training and data set
+       training, test = data.select("label","features").randomSplit([0.70, 0.30])
+
+      // Create Random Forest model and fit the model with training dataset
+       rf = RandomForestClassifier()
+       model = rf.fit(training)
+
+      // Generate prediction from test dataset
+      pred = model.transform(test)
+
+      // Evaluate  the accuracy of the model
+      evaluator = MulticlassClassificationEvaluator()
+      accuracy = evaluator.evaluate(pred)
+
+      // Show model accuracy
+      print("Accuracy:", accuracy)
+
+      // Report
+      predictionAndLabels = pred.select("prediction", "label").rdd
+      metrics = MulticlassMetrics(predictionAndLabels)
+      print("Confusion Matrix:", metrics.confusionMatrix())
+      print("Precision:", metrics.precision())
+      print("Recall:", metrics.recall())
+      print("F-measure:", metrics.fMeasure())
 
 
 References:
