@@ -232,6 +232,8 @@ Creatng spark session and data loading
         data = data.withColumn("label", F.when(F.col("num-of-doors") == "four", 1).otherwise(0)).select("label","length", "width","height")
         data.show()
 
+4.1
+
        // Create vector assembler for feature columns
        assembler = VectorAssembler(inputCols=data.columns[1:], outputCol="features")
        data = assembler.transform(data)
@@ -256,7 +258,7 @@ Creatng spark session and data loading
      print("Multinomial intercepts: " + str(mlr_model.interceptVector))
 
 
-
+4.2
 
 References:
 
