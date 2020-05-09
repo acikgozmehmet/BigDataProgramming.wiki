@@ -74,6 +74,8 @@ Naive Bayes is a simple multiclass classification algorithm with the assumption 
 
 NaiveBayes implements multinomial naive Bayes. It takes an RDD of LabeledPoint and an optional smoothing parameter lambda as input, an optional model type parameter (default is “multinomial”), and outputs a NaiveBayesModel, which can be used for evaluation and prediction.
 
+[Source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/SourceCode/classification/naive_bayes.py)
+
 
          // Create Navie Bayes model and fit the model with training dataset
          nb = NaiveBayes()
@@ -106,6 +108,8 @@ NaiveBayes implements multinomial naive Bayes. It takes an RDD of LabeledPoint a
 Decision trees are widely used since they are easy to interpret, handle categorical features, extend to the multiclass classification setting, do not require feature scaling, and are able to capture non-linearities and feature interactions.
 The decision tree is a greedy algorithm that performs a recursive binary partitioning of the feature space. The tree predicts the same label for each bottommost (leaf) partition. Each partition is chosen greedily by selecting the best split from a set of possible splits, in order to maximize the information gain at a tree node.
 
+[Source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/SourceCode/classification/decision_tree.py)
+
         dt =DecisionTreeClassifier()
         model = dt.fit(training)
 
@@ -134,6 +138,8 @@ The decision tree is a greedy algorithm that performs a recursive binary partiti
 ### c.	Random Forest
 
 Random forests are a popular family of classification and regression methods. Random forests are ensembles of decision trees. Random forests combine many decision trees in order to reduce the risk of overfitting.
+
+[Source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/SourceCode/classification/random_forest.py)
 
        // Splitting the data into training and data set
        training, test = data.select("label","features").randomSplit([0.70, 0.30])
@@ -174,6 +180,10 @@ In order to identify diabetes, the following  set of features are used to train 
 * admission_source_id
 * time_in_hospital
 * num_lab_procedures
+
+
+[Source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/SourceCode/clustering/kmeans.py)
+
 
         spark = SparkSession.builder.appName("DecisionTree App").getOrCreate()
         spark.sparkContext.setLogLevel("ERROR")
@@ -230,6 +240,9 @@ Creating spark session and data loading
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/3.1.png)
 
 #### a. Linear Regression
+
+[Source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/SourceCode/regression/lineer_regression.py)
+
          data = data.withColumnRenamed("wheel-base","label").select("label", "length", "width", "height")
          data.show()
 
@@ -260,6 +273,8 @@ Creating spark session and data loading
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/3.4.png)
 
 #### b. Logistic Regression
+
+[Source code](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/SourceCode/regression/logistic_regression.py)
 
         data = data.withColumn("label", F.when(F.col("num-of-doors") == "four", 1).otherwise(0)).select("label","length", "width","height")
         data.show()
