@@ -31,6 +31,9 @@ We are using following algorithms against the adult dataset given above.
 * Decision Tree
 * Random Forest
 
+This is a classification problem. The column X in the dataset is for the people who make more or less than 50K. 
+The **label **in the dataset is column X while the features (predictors) are **age**, **education-num** and **hours-per-week**.
+
 Creating spark session, data loading and data manipulations are exactly same in these algorithms. That's why it is better to show how these steps are implemented in here only once.
 
         // Creating spark session
@@ -66,6 +69,12 @@ Creating spark session, data loading and data manipulations are exactly same in 
          training, test = data.select("label","features").randomSplit([0.70, 0.30])
 
 ### a.	Naïve Bayes
+
+Naive Bayes is a simple multiclass classification algorithm with the assumption of independence between every pair of features. Naive Bayes can be trained very efficiently. Within a single pass to the training data, it computes the conditional probability distribution of each feature given label, and then it applies Bayes’ theorem to compute the conditional probability distribution of label given an observation and use it for prediction.
+
+NaiveBayes implements multinomial naive Bayes. It takes an RDD of LabeledPoint and an optional smoothing parameter lambda as input, an optional model type parameter (default is “multinomial”), and outputs a NaiveBayesModel, which can be used for evaluation and prediction.
+
+
          // Create Navie Bayes model and fit the model with training dataset
          nb = NaiveBayes()
          model = nb.fit(training)
@@ -94,6 +103,8 @@ Creating spark session, data loading and data manipulations are exactly same in 
 
 ### b.	Decision Tree
 
+Decision trees are widely used since they are easy to interpret, handle categorical features, extend to the multiclass classification setting, do not require feature scaling, and are able to capture non-linearities and feature interactions.
+The decision tree is a greedy algorithm that performs a recursive binary partitioning of the feature space. The tree predicts the same label for each bottommost (leaf) partition. Each partition is chosen greedily by selecting the best split from a set of possible splits, in order to maximize the information gain at a tree node.
 
         dt =DecisionTreeClassifier()
         model = dt.fit(training)
@@ -121,6 +132,8 @@ Creating spark session, data loading and data manipulations are exactly same in 
 
 
 ### c.	Random Forest
+
+Random forests are a popular family of classification and regression methods. Random forests are ensembles of decision trees. Random forests combine many decision trees in order to reduce the risk of overfitting.
 
        // Splitting the data into training and data set
        training, test = data.select("label","features").randomSplit([0.70, 0.30])
