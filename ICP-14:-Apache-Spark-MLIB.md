@@ -32,7 +32,7 @@ We are using following algorithms against the adult dataset given above.
 * Random Forest
 
 This is a classification problem. The column X in the dataset is for the people who make more or less than 50K. 
-The **label **in the dataset is column X while the features (predictors) are **age**, **education-num** and **hours-per-week**.
+The **label** in the dataset is column X while the features (predictors) are **age**, **education-num** and **hours-per-week**.
 
 Creating spark session, data loading and data manipulations are exactly same in these algorithms. That's why it is better to show how these steps are implemented in here only once.
 
@@ -167,6 +167,14 @@ Random forests are a popular family of classification and regression methods. Ra
 
 [Dataset](•	https://archive.ics.uci.edu/ml/datasets/Diabetes+130-US+hospitals+for+years+1999-2008)
 
+In order to identify diabetes, the following  set of features are used to train the model.
+
+* admission_type_id
+* discharge_disposition_id
+* admission_source_id
+* time_in_hospital
+* num_lab_procedures
+
         spark = SparkSession.builder.appName("DecisionTree App").getOrCreate()
         spark.sparkContext.setLogLevel("ERROR")
 
@@ -202,7 +210,12 @@ Random forests are a popular family of classification and regression methods. Ra
 
 [Dataset : https://archive.ics.uci.edu/ml/datasets/Automobile](https://archive.ics.uci.edu/ml/datasets/Automobile)
 
-Creatng spark session and data loading
+In order to predict the wheel-base, the following features are used to train the model
+* length
+* width
+* height
+
+Creating spark session and data loading
 
         spark = SparkSession.builder.appName("LinerReg App").getOrCreate()
         spark.sparkContext.setLogLevel("ERROR")
@@ -217,7 +230,6 @@ Creatng spark session and data loading
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/3.1.png)
 
 #### a. Linear Regression
-
          data = data.withColumnRenamed("wheel-base","label").select("label", "length", "width", "height")
          data.show()
 
@@ -246,7 +258,6 @@ Creatng spark session and data loading
         print("r2: %f" % trainingSummary.r2)
 
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/3.4.png)
-
 
 #### b. Logistic Regression
 
@@ -279,8 +290,14 @@ Creatng spark session and data loading
      print("Multinomial coefficients: " + str(mlr_model.coefficientMatrix))
      print("Multinomial intercepts: " + str(mlr_model.interceptVector))
 
-
 ![](https://github.com/acikgozmehmet/BigDataProgramming/blob/master/ICP-14/Documents/4.2.png)
+
+## Bonus 
+The following steps are executed in each question in the previous part. Please feel free to check out each question to see the following tasks.
+
+1. Show confusion matrix for any machine learning algorithm
+1. Calculate Precision. Recall, and F1-score
+1. Inference on custom data for any algorithm of your own. 
 
 
 References:
